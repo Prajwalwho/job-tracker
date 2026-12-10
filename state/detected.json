@@ -1,6 +1,19 @@
 {
+ "360 ONE WAM": {
+  "at": "2026-12-10T12:23:35+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "AU Small Finance Bank": {
+  "at": "2026-12-10T12:23:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Accenture": {
-  "at": "2026-12-10T11:55:06+00:00",
+  "at": "2026-12-10T12:22:41+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -13,9 +26,15 @@
   "slug": null
  },
  "Adidas": {
-  "at": "2026-12-10T11:55:02+00:00",
+  "at": "2026-12-10T12:22:20+00:00",
   "ats": "page",
   "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Aditya Birla Capital": {
+  "at": "2026-12-10T12:23:37+00:00",
+  "ats": "page",
   "how": "scanning careers page links",
   "slug": null
  },
@@ -26,14 +45,14 @@
   "slug": null
  },
  "Airtel": {
-  "at": "2026-12-10T11:54:59+00:00",
+  "at": "2026-12-10T12:21:26+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Akamai": {
-  "at": "2026-12-10T11:54:53+00:00",
+  "at": "2026-12-10T12:21:04+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -52,7 +71,7 @@
   "slug": null
  },
  "Apex Group": {
-  "at": "2026-12-10T11:54:46+00:00",
+  "at": "2026-12-10T12:18:17+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -64,8 +83,15 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Aranca": {
+  "at": "2026-12-10T12:23:47+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Arista Networks": {
-  "at": "2026-12-10T11:54:52+00:00",
+  "at": "2026-12-10T12:20:57+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -78,7 +104,7 @@
   "slug": null
  },
  "Autodesk": {
-  "at": "2026-12-10T11:54:54+00:00",
+  "at": "2026-12-10T12:23:49+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -91,14 +117,14 @@
   "slug": null
  },
  "BNP Paribas": {
-  "at": "2026-12-10T11:54:40+00:00",
+  "at": "2026-12-10T12:18:13+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "BNY": {
-  "at": "2026-12-10T11:54:42+00:00",
+  "at": "2026-12-10T12:18:13+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -110,12 +136,24 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Bajaj Finance": {
+  "at": "2026-12-10T12:23:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Bank of America": {
-  "at": "2026-12-10T11:54:39+00:00",
+  "at": "2026-12-10T12:18:12+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
   "slug": "https://ghr.wd1.myworkdayjobs.com/en-us/lateral-us"
+ },
+ "Bank of Baroda": {
+  "at": "2026-12-10T12:23:48+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
  },
  "BankBazaar": {
   "at": "2026-12-10T11:54:39+00:00",
@@ -124,7 +162,7 @@
   "slug": null
  },
  "Barclays": {
-  "at": "2026-12-10T11:54:35+00:00",
+  "at": "2026-12-10T12:18:10+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -149,7 +187,7 @@
   "slug": null
  },
  "Blinkit": {
-  "at": "2026-12-10T11:55:02+00:00",
+  "at": "2026-12-10T12:22:20+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -162,7 +200,7 @@
   "slug": "block"
  },
  "Bloomberg": {
-  "at": "2026-12-10T11:54:46+00:00",
+  "at": "2026-12-10T12:18:18+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -175,7 +213,7 @@
   "slug": null
  },
  "Buyhatke": {
-  "at": "2026-12-10T11:55:06+00:00",
+  "at": "2026-12-10T12:22:41+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -188,7 +226,7 @@
   "slug": null
  },
  "CDSL": {
-  "at": "2026-12-10T11:54:43+00:00",
+  "at": "2026-12-10T12:18:15+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -207,7 +245,7 @@
   "slug": null
  },
  "Cadence": {
-  "at": "2026-12-10T11:54:52+00:00",
+  "at": "2026-12-10T12:20:58+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -237,6 +275,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Cholamandalam Finance": {
+  "at": "2026-12-10T12:23:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Cisco (incl. Splunk)": {
   "at": "2026-12-10T11:54:53+00:00",
   "ats": "page",
@@ -250,14 +294,14 @@
   "slug": null
  },
  "Citi": {
-  "at": "2026-12-10T11:54:40+00:00",
+  "at": "2026-12-10T12:18:12+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
   "slug": "https://citi.wd5.myworkdayjobs.com/en-US/2"
  },
  "Cleartrip": {
-  "at": "2026-12-10T11:55:03+00:00",
+  "at": "2026-12-10T12:22:29+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -270,18 +314,24 @@
   "slug": null
  },
  "Cloud Software Group (Citrix)": {
-  "at": "2026-12-10T11:54:54+00:00",
+  "at": "2026-12-10T12:21:05+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Cloudera": {
-  "at": "2026-12-10T11:54:55+00:00",
+  "at": "2026-12-10T12:21:06+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
   "slug": "https://cloudera.wd5.myworkdayjobs.com/External_Career"
+ },
+ "Credit Saison India": {
+  "at": "2026-12-10T12:23:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
  },
  "Cult.fit": {
   "at": "2026-12-10T11:55:01+00:00",
@@ -290,7 +340,7 @@
   "slug": null
  },
  "DBS Bank": {
-  "at": "2026-12-10T11:54:41+00:00",
+  "at": "2026-12-10T12:18:13+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -314,8 +364,14 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Dezerv": {
+  "at": "2026-12-10T12:23:46+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Dream11 (Dream Sports)": {
-  "at": "2026-12-10T11:54:57+00:00",
+  "at": "2026-12-10T12:21:12+00:00",
   "ats": "lever",
   "failed": true,
   "how": "found on careers page",
@@ -324,6 +380,13 @@
  "EY": {
   "at": "2026-12-10T11:54:47+00:00",
   "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Edelweiss": {
+  "at": "2026-12-10T12:23:36+00:00",
+  "ats": "page",
+  "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
@@ -339,8 +402,14 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Federal Bank": {
+  "at": "2026-12-10T12:23:50+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Fidelity International": {
-  "at": "2026-12-10T11:54:42+00:00",
+  "at": "2026-12-10T12:18:13+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -348,6 +417,12 @@
  },
  "Flipkart": {
   "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Franklin Templeton India": {
+  "at": "2026-12-10T12:23:37+00:00",
   "ats": "page",
   "how": "scanning careers page links",
   "slug": null
@@ -370,6 +445,13 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Go Digit Insurance": {
+  "at": "2026-12-10T12:24:00+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Goldman Sachs": {
   "at": "2026-12-10T11:54:35+00:00",
   "ats": "page",
@@ -384,6 +466,12 @@
  },
  "Google DeepMind": {
   "at": "2026-12-10T11:54:50+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Grant Thornton Bharat": {
+  "at": "2026-12-10T12:24:03+00:00",
   "ats": "page",
   "how": "scanning careers page links",
   "slug": null
@@ -430,6 +518,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Hero FinCorp": {
+  "at": "2026-12-10T12:23:56+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "IBM": {
   "at": "2026-12-10T11:54:54+00:00",
   "ats": "page",
@@ -442,10 +536,42 @@
   "how": "scanning careers page links",
   "slug": null
  },
- "INDmoney": {
-  "at": "2026-12-10T11:54:37+00:00",
+ "ICICI Lombard": {
+  "at": "2026-12-10T12:24:00+00:00",
   "ats": "page",
   "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "ICICI Securities": {
+  "at": "2026-12-10T12:23:30+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "IDFC FIRST Bank": {
+  "at": "2026-12-10T12:23:50+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "IIFL": {
+  "at": "2026-12-10T12:23:32+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "INDmoney": {
+  "at": "2026-12-10T12:18:11+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "InCred": {
+  "at": "2026-12-10T12:23:57+00:00",
+  "ats": "page",
   "how": "scanning careers page links",
   "slug": null
  },
@@ -455,15 +581,22 @@
   "how": "guessed, verify it is the right company",
   "slug": "inmobi"
  },
+ "IndusInd Bank": {
+  "at": "2026-12-10T12:23:49+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Info Edge (Naukri)": {
-  "at": "2026-12-10T11:54:59+00:00",
+  "at": "2026-12-10T12:22:07+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Infosys": {
-  "at": "2026-12-10T11:55:07+00:00",
+  "at": "2026-12-10T12:23:14+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -471,6 +604,19 @@
  },
  "Intuit": {
   "at": "2026-12-10T11:54:51+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Invesco India": {
+  "at": "2026-12-10T12:23:38+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://invesco.wd1.myworkdayjobs.com/IVZ"
+ },
+ "JM Financial": {
+  "at": "2026-12-10T12:23:32+00:00",
   "ats": "page",
   "how": "scanning careers page links",
   "slug": null
@@ -494,7 +640,7 @@
   "slug": null
  },
  "Junglee Games": {
-  "at": "2026-12-10T11:55:00+00:00",
+  "at": "2026-12-10T12:22:09+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -512,8 +658,15 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Kissht": {
+  "at": "2026-12-10T12:23:47+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Kotak Mahindra Bank": {
-  "at": "2026-12-10T11:54:42+00:00",
+  "at": "2026-12-10T12:18:14+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -531,6 +684,18 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "L&T Finance": {
+  "at": "2026-12-10T12:23:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "LIC": {
+  "at": "2026-12-10T12:24:02+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Lendingkart": {
   "at": "2026-12-10T11:54:38+00:00",
   "ats": "page",
@@ -538,7 +703,7 @@
   "slug": null
  },
  "Lenskart": {
-  "at": "2026-12-10T11:55:00+00:00",
+  "at": "2026-12-10T12:22:11+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -563,7 +728,7 @@
   "slug": null
  },
  "MCX": {
-  "at": "2026-12-10T11:54:44+00:00",
+  "at": "2026-12-10T12:18:16+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -581,6 +746,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Mahindra Finance": {
+  "at": "2026-12-10T12:23:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "MakeMyTrip (incl. Goibibo)": {
   "at": "2026-12-10T11:55:02+00:00",
   "ats": "page",
@@ -588,7 +759,7 @@
   "slug": null
  },
  "Mastercard": {
-  "at": "2026-12-10T11:54:43+00:00",
+  "at": "2026-12-10T12:21:03+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -609,6 +780,7 @@
  "Meta": {
   "at": "2026-12-10T11:54:49+00:00",
   "ats": "page",
+  "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
@@ -642,6 +814,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Motilal Oswal": {
+  "at": "2026-12-10T12:23:27+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Mphasis": {
   "at": "2026-12-10T11:55:06+00:00",
   "ats": "page",
@@ -654,22 +832,28 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "NJ India Invest": {
+  "at": "2026-12-10T12:23:41+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "NSDL": {
-  "at": "2026-12-10T11:54:44+00:00",
+  "at": "2026-12-10T12:18:16+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "NSE": {
-  "at": "2026-12-10T11:54:36+00:00",
+  "at": "2026-12-10T12:18:10+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Navi": {
-  "at": "2026-12-10T11:54:36+00:00",
+  "at": "2026-12-10T12:18:11+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -687,6 +871,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Nexdigm": {
+  "at": "2026-12-10T12:24:03+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "NoBroker": {
   "at": "2026-12-10T11:55:00+00:00",
   "ats": "page",
@@ -699,10 +889,23 @@
   "how": "scanning careers page links",
   "slug": null
  },
- "Northern Trust": {
-  "at": "2026-12-10T11:54:42+00:00",
+ "Northern Arc": {
+  "at": "2026-12-10T12:23:59+00:00",
   "ats": "page",
   "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Northern Trust": {
+  "at": "2026-12-10T12:18:13+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Nuvama Wealth": {
+  "at": "2026-12-10T12:23:33+00:00",
+  "ats": "page",
   "how": "scanning careers page links",
   "slug": null
  },
@@ -719,14 +922,14 @@
   "slug": null
  },
  "Ola": {
-  "at": "2026-12-10T11:55:02+00:00",
+  "at": "2026-12-10T12:22:19+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Palo Alto Networks": {
-  "at": "2026-12-10T11:54:50+00:00",
+  "at": "2026-12-10T12:18:24+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -739,7 +942,7 @@
   "slug": null
  },
  "PayU": {
-  "at": "2026-12-10T11:54:39+00:00",
+  "at": "2026-12-10T12:18:12+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -769,8 +972,21 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Piramal Finance": {
+  "at": "2026-12-10T12:23:54+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Policybazaar (PB Fintech)": {
-  "at": "2026-12-10T11:54:39+00:00",
+  "at": "2026-12-10T12:18:12+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Poonawalla Fincorp": {
+  "at": "2026-12-10T12:23:56+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -794,8 +1010,15 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Punjab National Bank": {
+  "at": "2026-12-10T12:23:48+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "PwC India": {
-  "at": "2026-12-10T11:54:47+00:00",
+  "at": "2026-12-10T12:18:21+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -807,6 +1030,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "RBL Bank": {
+  "at": "2026-12-10T12:23:51+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Razorpay": {
   "at": "2026-12-10T11:54:35+00:00",
   "ats": "greenhouse",
@@ -814,7 +1043,7 @@
   "slug": "razorpaysoftwareprivatelimited"
  },
  "Red Hat": {
-  "at": "2026-12-10T11:54:54+00:00",
+  "at": "2026-12-10T12:23:54+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -832,8 +1061,21 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "SBI Life Insurance": {
+  "at": "2026-12-10T12:24:02+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "SS&C Technologies": {
-  "at": "2026-12-10T11:54:45+00:00",
+  "at": "2026-12-10T12:18:17+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Scripbox": {
+  "at": "2026-12-10T12:23:46+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -857,6 +1099,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Shriram Finance": {
+  "at": "2026-12-10T12:23:56+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Siemens EDA (Mentor)": {
   "at": "2026-12-10T11:54:55+00:00",
   "ats": "page",
@@ -876,7 +1124,7 @@
   "slug": null
  },
  "Snapdeal": {
-  "at": "2026-12-10T11:55:04+00:00",
+  "at": "2026-12-10T12:22:37+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -895,7 +1143,7 @@
   "slug": null
  },
  "Sprinklr": {
-  "at": "2026-12-10T11:54:57+00:00",
+  "at": "2026-12-10T12:21:13+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -907,8 +1155,20 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Star Health Insurance": {
+  "at": "2026-12-10T12:24:01+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "State Bank of India": {
+  "at": "2026-12-10T12:23:47+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "State Street": {
-  "at": "2026-12-10T11:54:42+00:00",
+  "at": "2026-12-10T12:21:00+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -927,7 +1187,7 @@
   "slug": null
  },
  "TCS": {
-  "at": "2026-12-10T11:55:07+00:00",
+  "at": "2026-12-10T12:23:11+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -939,6 +1199,12 @@
   "how": "scanning careers page links",
   "slug": null
  },
+ "Tata Capital": {
+  "at": "2026-12-10T12:23:54+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
  "Tech Mahindra": {
   "at": "2026-12-10T11:55:08+00:00",
   "ats": "page",
@@ -946,7 +1212,7 @@
   "slug": null
  },
  "Tesla": {
-  "at": "2026-12-10T11:54:51+00:00",
+  "at": "2026-12-10T12:18:47+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -977,21 +1243,26 @@
   "slug": "tripadvisor"
  },
  "UBS": {
-  "at": "2026-12-10T11:54:35+00:00",
+  "at": "2026-12-10T12:18:10+00:00",
   "ats": "page",
   "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "UGRO Capital": {
+  "at": "2026-12-10T12:23:59+00:00",
+  "ats": "page",
   "how": "scanning careers page links",
   "slug": null
  },
  "Uber": {
-  "at": "2026-12-10T11:54:50+00:00",
+  "at": "2026-12-10T12:18:37+00:00",
   "ats": "page",
-  "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Udaan": {
-  "at": "2026-12-10T11:54:58+00:00",
+  "at": "2026-12-10T12:21:14+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -1006,6 +1277,13 @@
  "Upstox": {
   "at": "2026-12-10T11:54:39+00:00",
   "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Vivriti Capital": {
+  "at": "2026-12-10T12:23:59+00:00",
+  "ats": "page",
+  "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
@@ -1028,7 +1306,7 @@
   "slug": null
  },
  "Workday": {
-  "at": "2026-12-10T11:54:53+00:00",
+  "at": "2026-12-10T12:23:43+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -1047,21 +1325,28 @@
   "slug": null
  },
  "Yatra": {
-  "at": "2026-12-10T11:55:05+00:00",
+  "at": "2026-12-10T12:22:41+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Yellow.ai": {
-  "at": "2026-12-10T11:55:03+00:00",
+  "at": "2026-12-10T12:22:31+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Yes Bank": {
+  "at": "2026-12-10T12:23:50+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
   "slug": null
  },
  "Zendesk": {
-  "at": "2026-12-10T11:54:55+00:00",
+  "at": "2026-12-10T12:21:05+00:00",
   "ats": "workday",
   "failed": true,
   "how": "found on careers page",
@@ -1098,7 +1383,7 @@
   "slug": null
  },
  "eBay": {
-  "at": "2026-12-10T11:54:53+00:00",
+  "at": "2026-12-10T12:21:03+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
@@ -1117,7 +1402,7 @@
   "slug": null
  },
  "smallcase": {
-  "at": "2026-12-10T11:54:37+00:00",
+  "at": "2026-12-10T12:18:11+00:00",
   "ats": "page",
   "failed": true,
   "how": "scanning careers page links",
