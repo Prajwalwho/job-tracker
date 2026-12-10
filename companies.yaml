@@ -1,6 +1,7 @@
 # One line per company. careers = official careers page (used for auto-detection and as the link in STATUS.md).
 # Optional: ats + slug pins the careers system (greenhouse | lever | ashby | smartrecruiters | workday | amazon).
 # If a pin fails, the tracker falls back to auto-detection, so a wrong pin is harmless.
+# hq: india = Indian company; its jobs with no location are treated as India.
 # priority: true = your top-15 list (starred in README, sent first in alerts).
 
 # ---------- Priority 15 ----------
@@ -11,35 +12,35 @@
 - {name: Barclays, tier: Bank, priority: true, careers: "https://search.jobs.barclays/"}
 - {name: UBS, tier: Bank, priority: true, careers: "https://www.ubs.com/global/en/careers.html"}
 - {name: BlackRock, tier: Bank, priority: true, careers: "https://careers.blackrock.com/", ats: workday, slug: "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"}
-- {name: PhonePe, tier: Fintech, priority: true, careers: "https://www.phonepe.com/careers/", ats: greenhouse, slug: phonepe}
-- {name: Razorpay, tier: Fintech, priority: true, careers: "https://razorpay.com/jobs/"}
-- {name: Juspay, tier: Fintech, priority: true, careers: "https://juspay.io/careers"}
-- {name: Zeta, tier: Fintech, priority: true, careers: "https://www.zeta.tech/in/careers/"}
-- {name: Groww, tier: Fintech, priority: true, careers: "https://groww.in/careers"}
-- {name: CRED, tier: Fintech, priority: true, careers: "https://careers.cred.club/"}
-- {name: Zerodha, tier: Fintech, priority: true, careers: "https://zerodha.com/careers/"}
-- {name: NSE, tier: Markets, priority: true, careers: "https://www.nseindia.com/careers"}
+- {name: PhonePe, tier: Fintech, hq: india, priority: true, careers: "https://www.phonepe.com/careers/", ats: greenhouse, slug: phonepe}
+- {name: Razorpay, tier: Fintech, hq: india, priority: true, careers: "https://razorpay.com/jobs/"}
+- {name: Juspay, tier: Fintech, hq: india, priority: true, careers: "https://juspay.io/careers"}
+- {name: Zeta, tier: Fintech, hq: india, priority: true, careers: "https://www.zeta.tech/in/careers/"}
+- {name: Groww, tier: Fintech, hq: india, priority: true, careers: "https://groww.in/careers"}
+- {name: CRED, tier: Fintech, hq: india, priority: true, careers: "https://careers.cred.club/"}
+- {name: Zerodha, tier: Fintech, hq: india, priority: true, careers: "https://zerodha.com/careers/"}
+- {name: NSE, tier: Markets, hq: india, priority: true, careers: "https://www.nseindia.com/careers"}
 
 # ---------- Fintech ----------
-- {name: Paytm, tier: Fintech, careers: "https://paytm.com/careers/"}
-- {name: Pine Labs, tier: Fintech, careers: "https://www.pinelabs.com/careers"}
-- {name: Cashfree Payments, tier: Fintech, careers: "https://www.cashfree.com/careers/"}
-- {name: Navi, tier: Fintech, careers: "https://navi.com/careers"}
-- {name: BharatPe, tier: Fintech, careers: "https://bharatpe.com/careers"}
-- {name: MobiKwik, tier: Fintech, careers: "https://www.mobikwik.com/careers"}
-- {name: smallcase, tier: Fintech, careers: "https://www.smallcase.com/careers"}
-- {name: INDmoney, tier: Fintech, careers: "https://www.indmoney.com/careers"}
-- {name: Perfios, tier: Fintech, careers: "https://www.perfios.com/careers"}
-- {name: M2P Fintech, tier: Fintech, careers: "https://m2pfintech.com/careers/"}
-- {name: KreditBee, tier: Fintech, careers: "https://www.kreditbee.in/careers"}
-- {name: Lendingkart, tier: Fintech, careers: "https://www.lendingkart.com/careers/"}
-- {name: Jar, tier: Fintech, careers: "https://www.myjar.app/careers"}
-- {name: Angel One, tier: Fintech, careers: "https://www.angelone.in/careers"}
-- {name: Upstox, tier: Fintech, careers: "https://upstox.com/careers/"}
-- {name: Policybazaar (PB Fintech), tier: Fintech, careers: "https://www.pbfintech.in/careers/"}
-- {name: PayU, tier: Fintech, careers: "https://corporate.payu.com/careers/"}
-- {name: Slice, tier: Fintech, careers: "https://www.sliceit.com/careers"}
-- {name: BankBazaar, tier: Fintech, careers: "https://www.bankbazaar.com/careers.html"}
+- {name: Paytm, tier: Fintech, hq: india, careers: "https://paytm.com/careers/"}
+- {name: Pine Labs, tier: Fintech, hq: india, careers: "https://www.pinelabs.com/careers"}
+- {name: Cashfree Payments, tier: Fintech, hq: india, careers: "https://www.cashfree.com/careers/"}
+- {name: Navi, tier: Fintech, hq: india, careers: "https://navi.com/careers"}
+- {name: BharatPe, tier: Fintech, hq: india, careers: "https://bharatpe.com/careers"}
+- {name: MobiKwik, tier: Fintech, hq: india, careers: "https://www.mobikwik.com/careers"}
+- {name: smallcase, tier: Fintech, hq: india, careers: "https://www.smallcase.com/careers"}
+- {name: INDmoney, tier: Fintech, hq: india, careers: "https://www.indmoney.com/careers"}
+- {name: Perfios, tier: Fintech, hq: india, careers: "https://www.perfios.com/careers"}
+- {name: M2P Fintech, tier: Fintech, hq: india, careers: "https://m2pfintech.com/careers/"}
+- {name: KreditBee, tier: Fintech, hq: india, careers: "https://www.kreditbee.in/careers"}
+- {name: Lendingkart, tier: Fintech, hq: india, careers: "https://www.lendingkart.com/careers/"}
+- {name: Jar, tier: Fintech, hq: india, careers: "https://www.myjar.app/careers"}
+- {name: Angel One, tier: Fintech, hq: india, careers: "https://www.angelone.in/careers"}
+- {name: Upstox, tier: Fintech, hq: india, careers: "https://upstox.com/careers/"}
+- {name: Policybazaar (PB Fintech), tier: Fintech, hq: india, careers: "https://www.pbfintech.in/careers/"}
+- {name: PayU, tier: Fintech, hq: india, careers: "https://corporate.payu.com/careers/"}
+- {name: Slice, tier: Fintech, hq: india, careers: "https://www.sliceit.com/careers"}
+- {name: BankBazaar, tier: Fintech, hq: india, careers: "https://www.bankbazaar.com/careers.html"}
 
 # ---------- Global banks and financial institutions ----------
 - {name: Bank of America, tier: Bank, careers: "https://careers.bankofamerica.com/"}
@@ -58,32 +59,32 @@
 - {name: Northern Trust, tier: Bank, careers: "https://careers.northerntrust.com/"}
 - {name: Nomura, tier: Bank, careers: "https://www.nomura.com/careers/"}
 - {name: Jefferies, tier: Bank, careers: "https://www.jefferies.com/careers/"}
-- {name: Kotak Mahindra Bank, tier: Bank, careers: "https://www.kotak.com/en/careers.html"}
-- {name: ICICI Bank, tier: Bank, careers: "https://www.icicicareers.com/"}
-- {name: HDFC Bank, tier: Bank, careers: "https://www.hdfcbank.com/personal/about-us/careers"}
-- {name: Axis Bank, tier: Bank, careers: "https://www.axisbank.com/careers"}
+- {name: Kotak Mahindra Bank, tier: Bank, hq: india, careers: "https://www.kotak.com/en/careers.html"}
+- {name: ICICI Bank, tier: Bank, hq: india, careers: "https://www.icicicareers.com/"}
+- {name: HDFC Bank, tier: Bank, hq: india, careers: "https://www.hdfcbank.com/personal/about-us/careers"}
+- {name: Axis Bank, tier: Bank, hq: india, careers: "https://www.axisbank.com/careers"}
 - {name: Visa, tier: T1, careers: "https://corporate.visa.com/en/jobs/", ats: smartrecruiters, slug: Visa}
 - {name: Mastercard, tier: T2, careers: "https://careers.mastercard.com/", ats: workday, slug: "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"}
 - {name: PayPal, tier: T1, careers: "https://careers.pypl.com/"}
 
 # ---------- Markets and financial data ----------
-- {name: BSE, tier: Markets, careers: "https://www.bseindia.com/static/about/careers.aspx"}
-- {name: CDSL, tier: Markets, careers: "https://www.cdslindia.com/"}
-- {name: NSDL, tier: Markets, careers: "https://nsdl.co.in/careers.php"}
-- {name: MCX, tier: Markets, careers: "https://www.mcxindia.com/careers"}
+- {name: BSE, tier: Markets, hq: india, careers: "https://www.bseindia.com/static/about/careers.aspx"}
+- {name: CDSL, tier: Markets, hq: india, careers: "https://www.cdslindia.com/"}
+- {name: NSDL, tier: Markets, hq: india, careers: "https://nsdl.co.in/careers.php"}
+- {name: MCX, tier: Markets, hq: india, careers: "https://www.mcxindia.com/careers"}
 - {name: MSCI, tier: FinData, careers: "https://careers.msci.com/"}
 - {name: Morningstar, tier: FinData, careers: "https://www.morningstar.com/careers"}
-- {name: CRISIL, tier: FinData, careers: "https://www.crisil.com/en/home/careers.html"}
+- {name: CRISIL, tier: FinData, hq: india, careers: "https://www.crisil.com/en/home/careers.html"}
 - {name: Evalueserve, tier: FinData, careers: "https://www.evalueserve.com/careers/"}
 - {name: Kroll, tier: FinData, careers: "https://careers.kroll.com/"}
 - {name: SS&C Technologies, tier: FinData, careers: "https://www.ssctech.com/careers"}
 - {name: Apex Group, tier: FinData, careers: "https://www.apexgroup.com/careers/"}
 - {name: Citco, tier: FinData, careers: "https://www.citco.com/careers"}
 - {name: Bloomberg, tier: T1, careers: "https://www.bloomberg.com/company/careers/"}
-- {name: Deloitte India, tier: Consulting, careers: "https://www2.deloitte.com/in/en/careers.html"}
+- {name: Deloitte India, tier: Consulting, hq: india, careers: "https://www2.deloitte.com/in/en/careers.html"}
 - {name: EY, tier: Consulting, careers: "https://careers.ey.com/"}
-- {name: PwC India, tier: Consulting, careers: "https://www.pwc.in/careers.html"}
-- {name: KPMG India, tier: Consulting, careers: "https://kpmg.com/in/en/careers.html"}
+- {name: PwC India, tier: Consulting, hq: india, careers: "https://www.pwc.in/careers.html"}
+- {name: KPMG India, tier: Consulting, hq: india, careers: "https://kpmg.com/in/en/careers.html"}
 
 # ---------- Tier 1 global tech ----------
 - {name: Google, tier: T1, careers: "https://www.google.com/about/careers/applications/jobs/results/?location=India"}
@@ -128,7 +129,7 @@
 # ---------- Tier 2 ----------
 - {name: eBay, tier: T2, careers: "https://jobs.ebayinc.com/"}
 - {name: Shopify, tier: T2, careers: "https://www.shopify.com/careers"}
-- {name: Flipkart, tier: T2, careers: "https://www.flipkartcareers.com/"}
+- {name: Flipkart, tier: T2, hq: india, careers: "https://www.flipkartcareers.com/"}
 - {name: Cisco (incl. Splunk), tier: T2, careers: "https://jobs.cisco.com/"}
 - {name: Akamai, tier: T2, careers: "https://www.akamai.com/careers"}
 - {name: Asana, tier: T2, careers: "https://asana.com/jobs", ats: greenhouse, slug: asana}
@@ -151,115 +152,115 @@
 - {name: HP, tier: T2, careers: "https://jobs.hp.com/"}
 - {name: Eightfold AI, tier: T2, careers: "https://eightfold.ai/careers/"}
 - {name: Gen Digital (NortonLifeLock), tier: T2, careers: "https://careers.gendigital.com/"}
-- {name: Meesho, tier: T2, careers: "https://www.meesho.io/careers"}
-- {name: Zepto, tier: T2, careers: "https://www.zeptonow.com/careers"}
-- {name: Media.net, tier: T2, careers: "https://careers.media.net/"}
-- {name: InMobi, tier: T2, careers: "https://www.inmobi.com/company/careers"}
-- {name: Dream11 (Dream Sports), tier: T2, careers: "https://www.dreamsports.group/careers"}
-- {name: Chargebee, tier: T2, careers: "https://www.chargebee.com/careers/"}
+- {name: Meesho, tier: T2, hq: india, careers: "https://www.meesho.io/careers"}
+- {name: Zepto, tier: T2, hq: india, careers: "https://www.zeptonow.com/careers"}
+- {name: Media.net, tier: T2, hq: india, careers: "https://careers.media.net/"}
+- {name: InMobi, tier: T2, hq: india, careers: "https://www.inmobi.com/company/careers"}
+- {name: Dream11 (Dream Sports), tier: T2, hq: india, careers: "https://www.dreamsports.group/careers"}
+- {name: Chargebee, tier: T2, hq: india, careers: "https://www.chargebee.com/careers/"}
 - {name: Postman, tier: T2, careers: "https://www.postman.com/company/careers/"}
 - {name: Sprinklr, tier: T2, careers: "https://www.sprinklr.com/careers/"}
-- {name: MindTickle, tier: T2, careers: "https://www.mindtickle.com/careers/"}
-- {name: ShareChat, tier: T2, careers: "https://sharechat.com/careers"}
+- {name: MindTickle, tier: T2, hq: india, careers: "https://www.mindtickle.com/careers/"}
+- {name: ShareChat, tier: T2, hq: india, careers: "https://sharechat.com/careers"}
 - {name: Freshworks, tier: T2, careers: "https://www.freshworks.com/company/careers/"}
-- {name: CleverTap, tier: T2, careers: "https://clevertap.com/careers/"}
+- {name: CleverTap, tier: T2, hq: india, careers: "https://clevertap.com/careers/"}
 - {name: C2FO, tier: T2, careers: "https://c2fo.com/careers/"}
-- {name: Udaan, tier: T2, careers: "https://udaan.com/careers"}
-- {name: Swiggy, tier: T2, careers: "https://careers.swiggy.com/"}
-- {name: Zomato (Eternal), tier: T2, careers: "https://www.zomato.com/careers"}
-- {name: Myntra, tier: T2, careers: "https://careers.myntra.com/"}
+- {name: Udaan, tier: T2, hq: india, careers: "https://udaan.com/careers"}
+- {name: Swiggy, tier: T2, hq: india, careers: "https://careers.swiggy.com/"}
+- {name: Zomato (Eternal), tier: T2, hq: india, careers: "https://www.zomato.com/careers"}
+- {name: Myntra, tier: T2, hq: india, careers: "https://careers.myntra.com/"}
 - {name: Trilogy (CodeNation), tier: T2, careers: "https://www.trilogy.com/"}
 
 # ---------- Tier 3 ----------
 - {name: Thoughtworks, tier: T3, careers: "https://www.thoughtworks.com/careers"}
 - {name: Publicis Sapient, tier: T3, careers: "https://careers.publicissapient.com/"}
-- {name: Airtel, tier: T3, careers: "https://www.airtel.in/careers"}
-- {name: Delhivery, tier: T3, careers: "https://www.delhivery.com/careers"}
-- {name: Info Edge (Naukri), tier: T3, careers: "https://careers.infoedge.in/"}
+- {name: Airtel, tier: T3, hq: india, careers: "https://www.airtel.in/careers"}
+- {name: Delhivery, tier: T3, hq: india, careers: "https://www.delhivery.com/careers"}
+- {name: Info Edge (Naukri), tier: T3, hq: india, careers: "https://careers.infoedge.in/"}
 - {name: GreyOrange, tier: T3, careers: "https://www.greyorange.com/careers/"}
-- {name: Junglee Games, tier: T3, careers: "https://www.jungleegames.com/careers"}
-- {name: BigBasket, tier: T3, careers: "https://careers.bigbasket.com/"}
-- {name: Tata 1mg, tier: T3, careers: "https://www.1mg.com/jobs"}
-- {name: Nykaa, tier: T3, careers: "https://careers.nykaa.com/"}
-- {name: Lenskart, tier: T3, careers: "https://www.lenskart.com/careers"}
-- {name: NoBroker, tier: T3, careers: "https://www.nobroker.in/careers"}
-- {name: Cult.fit, tier: T3, careers: "https://www.cult.fit/careers"}
-- {name: Ola, tier: T3, careers: "https://www.olacabs.com/careers"}
-- {name: Blinkit, tier: T3, careers: "https://blinkit.com/careers"}
+- {name: Junglee Games, tier: T3, hq: india, careers: "https://www.jungleegames.com/careers"}
+- {name: BigBasket, tier: T3, hq: india, careers: "https://careers.bigbasket.com/"}
+- {name: Tata 1mg, tier: T3, hq: india, careers: "https://www.1mg.com/jobs"}
+- {name: Nykaa, tier: T3, hq: india, careers: "https://careers.nykaa.com/"}
+- {name: Lenskart, tier: T3, hq: india, careers: "https://www.lenskart.com/careers"}
+- {name: NoBroker, tier: T3, hq: india, careers: "https://www.nobroker.in/careers"}
+- {name: Cult.fit, tier: T3, hq: india, careers: "https://www.cult.fit/careers"}
+- {name: Ola, tier: T3, hq: india, careers: "https://www.olacabs.com/careers"}
+- {name: Blinkit, tier: T3, hq: india, careers: "https://blinkit.com/careers"}
 - {name: Adidas, tier: T3, careers: "https://careers.adidas-group.com/"}
-- {name: Cars24, tier: T3, careers: "https://www.cars24.com/careers/"}
-- {name: Zoho, tier: T3, careers: "https://www.zoho.com/careers/"}
-- {name: MakeMyTrip (incl. Goibibo), tier: T3, careers: "https://careers.makemytrip.com/"}
-- {name: Cleartrip, tier: T3, careers: "https://www.cleartrip.com/careers"}
-- {name: Practo, tier: T3, careers: "https://www.practo.com/company/careers"}
-- {name: Yellow.ai, tier: T3, careers: "https://yellow.ai/careers/"}
-- {name: upGrad, tier: T3, careers: "https://www.upgrad.com/careers/"}
-- {name: Unacademy, tier: T3, careers: "https://unacademy.com/careers"}
+- {name: Cars24, tier: T3, hq: india, careers: "https://www.cars24.com/careers/"}
+- {name: Zoho, tier: T3, hq: india, careers: "https://www.zoho.com/careers/"}
+- {name: MakeMyTrip (incl. Goibibo), tier: T3, hq: india, careers: "https://careers.makemytrip.com/"}
+- {name: Cleartrip, tier: T3, hq: india, careers: "https://www.cleartrip.com/careers"}
+- {name: Practo, tier: T3, hq: india, careers: "https://www.practo.com/company/careers"}
+- {name: Yellow.ai, tier: T3, hq: india, careers: "https://yellow.ai/careers/"}
+- {name: upGrad, tier: T3, hq: india, careers: "https://www.upgrad.com/careers/"}
+- {name: Unacademy, tier: T3, hq: india, careers: "https://unacademy.com/careers"}
 - {name: myKaarma, tier: T3, careers: "https://www.mykaarma.com/careers"}
-- {name: Snapdeal, tier: T3, careers: "https://www.snapdeal.com/page/careers"}
-- {name: Livspace, tier: T3, careers: "https://www.livspace.com/in/careers"}
-- {name: ixigo, tier: T3, careers: "https://www.ixigo.com/careers"}
-- {name: Yatra, tier: T3, careers: "https://www.yatra.com/online/careers"}
-- {name: Buyhatke, tier: T3, careers: "https://buyhatke.com/careers"}
+- {name: Snapdeal, tier: T3, hq: india, careers: "https://www.snapdeal.com/page/careers"}
+- {name: Livspace, tier: T3, hq: india, careers: "https://www.livspace.com/in/careers"}
+- {name: ixigo, tier: T3, hq: india, careers: "https://www.ixigo.com/careers"}
+- {name: Yatra, tier: T3, hq: india, careers: "https://www.yatra.com/online/careers"}
+- {name: Buyhatke, tier: T3, hq: india, careers: "https://buyhatke.com/careers"}
 
 # ---------- Tier 4 (IT services, apply in bulk) ----------
 - {name: Accenture, tier: T4, careers: "https://www.accenture.com/in-en/careers"}
 - {name: Capgemini, tier: T4, careers: "https://www.capgemini.com/in-en/careers/"}
-- {name: Mphasis, tier: T4, careers: "https://careers.mphasis.com/"}
-- {name: TCS, tier: T4, careers: "https://ibegin.tcs.com/"}
-- {name: Wipro, tier: T4, careers: "https://careers.wipro.com/"}
-- {name: Infosys, tier: T4, careers: "https://career.infosys.com/"}
-- {name: HCLTech, tier: T4, careers: "https://www.hcltech.com/careers"}
-- {name: Tech Mahindra, tier: T4, careers: "https://careers.techmahindra.com/"}
+- {name: Mphasis, tier: T4, hq: india, careers: "https://careers.mphasis.com/"}
+- {name: TCS, tier: T4, hq: india, careers: "https://ibegin.tcs.com/"}
+- {name: Wipro, tier: T4, hq: india, careers: "https://careers.wipro.com/"}
+- {name: Infosys, tier: T4, hq: india, careers: "https://career.infosys.com/"}
+- {name: HCLTech, tier: T4, hq: india, careers: "https://www.hcltech.com/careers"}
+- {name: Tech Mahindra, tier: T4, hq: india, careers: "https://careers.techmahindra.com/"}
 - {name: Accolite (Bounteous), tier: T4, careers: "https://www.bounteous.com/careers/"}
 
 # ---------- More finance companies with in-house tech teams (from the 200-company finance list) ----------
 # Broking, wealth and AMCs
-- {name: Motilal Oswal, tier: Markets, careers: "https://www.motilaloswalgroup.com/careers"}
-- {name: ICICI Securities, tier: Markets, careers: "https://www.icicisecurities.com/careers"}
-- {name: IIFL, tier: Markets, careers: "https://www.iifl.com/careers"}
-- {name: JM Financial, tier: Markets, careers: "https://www.jmfl.com/careers"}
-- {name: Nuvama Wealth, tier: Markets, careers: "https://www.nuvamawealth.com/careers"}
-- {name: 360 ONE WAM, tier: Markets, careers: "https://www.360.one/careers"}
-- {name: Edelweiss, tier: Markets, careers: "https://www.edelweissfin.com/careers"}
-- {name: Aditya Birla Capital, tier: Markets, careers: "https://www.adityabirlacapital.com/careers"}
+- {name: Motilal Oswal, tier: Markets, hq: india, careers: "https://www.motilaloswalgroup.com/careers"}
+- {name: ICICI Securities, tier: Markets, hq: india, careers: "https://www.icicisecurities.com/careers"}
+- {name: IIFL, tier: Markets, hq: india, careers: "https://www.iifl.com/careers"}
+- {name: JM Financial, tier: Markets, hq: india, careers: "https://www.jmfl.com/careers"}
+- {name: Nuvama Wealth, tier: Markets, hq: india, careers: "https://www.nuvamawealth.com/careers"}
+- {name: 360 ONE WAM, tier: Markets, hq: india, careers: "https://www.360.one/careers"}
+- {name: Edelweiss, tier: Markets, hq: india, careers: "https://www.edelweissfin.com/careers"}
+- {name: Aditya Birla Capital, tier: Markets, hq: india, careers: "https://www.adityabirlacapital.com/careers"}
 - {name: Franklin Templeton India, tier: Bank, careers: "https://www.franklintempleton.com/careers"}
 - {name: Invesco India, tier: Bank, careers: "https://careers.invesco.com/"}
-- {name: NJ India Invest, tier: Markets, careers: "https://www.njgroup.in/"}
-- {name: Dezerv, tier: Fintech, careers: "https://www.dezerv.in/careers/"}
-- {name: Scripbox, tier: Fintech, careers: "https://scripbox.com/careers"}
-- {name: Kissht, tier: Fintech, careers: "https://kissht.com/careers"}
-- {name: Aranca, tier: FinData, careers: "https://www.aranca.com/careers"}
+- {name: NJ India Invest, tier: Markets, hq: india, careers: "https://www.njgroup.in/"}
+- {name: Dezerv, tier: Fintech, hq: india, careers: "https://www.dezerv.in/careers/"}
+- {name: Scripbox, tier: Fintech, hq: india, careers: "https://scripbox.com/careers"}
+- {name: Kissht, tier: Fintech, hq: india, careers: "https://kissht.com/careers"}
+- {name: Aranca, tier: FinData, hq: india, careers: "https://www.aranca.com/careers"}
 # Indian banks (government banks hire IT officers through exam notifications on these pages)
-- {name: State Bank of India, tier: Bank, careers: "https://sbi.co.in/web/careers"}
-- {name: Bank of Baroda, tier: Bank, careers: "https://www.bankofbaroda.in/career"}
-- {name: Punjab National Bank, tier: Bank, careers: "https://www.pnbindia.in/Recruitments.aspx"}
-- {name: IndusInd Bank, tier: Bank, careers: "https://www.indusind.com/in/en/careers.html"}
-- {name: Yes Bank, tier: Bank, careers: "https://www.yesbank.in/about-us/careers"}
-- {name: IDFC FIRST Bank, tier: Bank, careers: "https://www.idfcfirstbank.com/careers"}
-- {name: Federal Bank, tier: Bank, careers: "https://www.federalbank.co.in/careers"}
-- {name: RBL Bank, tier: Bank, careers: "https://www.rblbank.com/careers"}
-- {name: AU Small Finance Bank, tier: Bank, careers: "https://www.aubank.in/careers"}
+- {name: State Bank of India, tier: Bank, hq: india, careers: "https://sbi.co.in/web/careers"}
+- {name: Bank of Baroda, tier: Bank, hq: india, careers: "https://www.bankofbaroda.in/career"}
+- {name: Punjab National Bank, tier: Bank, hq: india, careers: "https://www.pnbindia.in/Recruitments.aspx"}
+- {name: IndusInd Bank, tier: Bank, hq: india, careers: "https://www.indusind.com/in/en/careers.html"}
+- {name: Yes Bank, tier: Bank, hq: india, careers: "https://www.yesbank.in/about-us/careers"}
+- {name: IDFC FIRST Bank, tier: Bank, hq: india, careers: "https://www.idfcfirstbank.com/careers"}
+- {name: Federal Bank, tier: Bank, hq: india, careers: "https://www.federalbank.co.in/careers"}
+- {name: RBL Bank, tier: Bank, hq: india, careers: "https://www.rblbank.com/careers"}
+- {name: AU Small Finance Bank, tier: Bank, hq: india, careers: "https://www.aubank.in/careers"}
 # NBFCs and lenders
-- {name: Bajaj Finance, tier: NBFC, careers: "https://www.bajajfinserv.in/careers"}
-- {name: Piramal Finance, tier: NBFC, careers: "https://www.piramalfinance.com/careers"}
-- {name: Tata Capital, tier: NBFC, careers: "https://www.tatacapital.com/careers.html"}
-- {name: Cholamandalam Finance, tier: NBFC, careers: "https://www.cholamandalam.com/careers"}
-- {name: Mahindra Finance, tier: NBFC, careers: "https://www.mahindrafinance.com/careers"}
-- {name: L&T Finance, tier: NBFC, careers: "https://www.ltfs.com/careers"}
-- {name: Shriram Finance, tier: NBFC, careers: "https://www.shriramfinance.in/careers"}
-- {name: Poonawalla Fincorp, tier: NBFC, careers: "https://poonawallafincorp.com/careers"}
-- {name: Hero FinCorp, tier: NBFC, careers: "https://www.herofincorp.com/careers"}
-- {name: InCred, tier: NBFC, careers: "https://www.incred.com/careers/"}
-- {name: Credit Saison India, tier: NBFC, careers: "https://www.creditsaison.in/careers"}
-- {name: UGRO Capital, tier: NBFC, careers: "https://www.ugrocapital.com/careers"}
-- {name: Vivriti Capital, tier: NBFC, careers: "https://www.vivriticapital.com/careers"}
-- {name: Northern Arc, tier: NBFC, careers: "https://www.northernarc.com/careers"}
+- {name: Bajaj Finance, tier: NBFC, hq: india, careers: "https://www.bajajfinserv.in/careers"}
+- {name: Piramal Finance, tier: NBFC, hq: india, careers: "https://www.piramalfinance.com/careers"}
+- {name: Tata Capital, tier: NBFC, hq: india, careers: "https://www.tatacapital.com/careers.html"}
+- {name: Cholamandalam Finance, tier: NBFC, hq: india, careers: "https://www.cholamandalam.com/careers"}
+- {name: Mahindra Finance, tier: NBFC, hq: india, careers: "https://www.mahindrafinance.com/careers"}
+- {name: L&T Finance, tier: NBFC, hq: india, careers: "https://www.ltfs.com/careers"}
+- {name: Shriram Finance, tier: NBFC, hq: india, careers: "https://www.shriramfinance.in/careers"}
+- {name: Poonawalla Fincorp, tier: NBFC, hq: india, careers: "https://poonawallafincorp.com/careers"}
+- {name: Hero FinCorp, tier: NBFC, hq: india, careers: "https://www.herofincorp.com/careers"}
+- {name: InCred, tier: NBFC, hq: india, careers: "https://www.incred.com/careers/"}
+- {name: Credit Saison India, tier: NBFC, hq: india, careers: "https://www.creditsaison.in/careers"}
+- {name: UGRO Capital, tier: NBFC, hq: india, careers: "https://www.ugrocapital.com/careers"}
+- {name: Vivriti Capital, tier: NBFC, hq: india, careers: "https://www.vivriticapital.com/careers"}
+- {name: Northern Arc, tier: NBFC, hq: india, careers: "https://www.northernarc.com/careers"}
 # Insurance and consulting
-- {name: ICICI Lombard, tier: Insurance, careers: "https://www.icicilombard.com/careers"}
-- {name: Go Digit Insurance, tier: Insurance, careers: "https://www.godigit.com/careers"}
-- {name: Star Health Insurance, tier: Insurance, careers: "https://www.starhealth.in/careers"}
-- {name: SBI Life Insurance, tier: Insurance, careers: "https://www.sbilife.co.in/en/about-us/careers"}
-- {name: LIC, tier: Insurance, careers: "https://licindia.in/careers"}
-- {name: Grant Thornton Bharat, tier: Consulting, careers: "https://www.grantthornton.in/careers/"}
-- {name: Nexdigm, tier: Consulting, careers: "https://www.nexdigm.com/careers/"}
+- {name: ICICI Lombard, tier: Insurance, hq: india, careers: "https://www.icicilombard.com/careers"}
+- {name: Go Digit Insurance, tier: Insurance, hq: india, careers: "https://www.godigit.com/careers"}
+- {name: Star Health Insurance, tier: Insurance, hq: india, careers: "https://www.starhealth.in/careers"}
+- {name: SBI Life Insurance, tier: Insurance, hq: india, careers: "https://www.sbilife.co.in/en/about-us/careers"}
+- {name: LIC, tier: Insurance, hq: india, careers: "https://licindia.in/careers"}
+- {name: Grant Thornton Bharat, tier: Consulting, hq: india, careers: "https://www.grantthornton.in/careers/"}
+- {name: Nexdigm, tier: Consulting, hq: india, careers: "https://www.nexdigm.com/careers/"}

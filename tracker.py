@@ -42,11 +42,23 @@ EXCLUDE = re.compile(r"\b(senior|sr|staff|principal|lead|manager|director|head|v
 INTERN = re.compile(r"\b(intern|interns|internship|trainee|apprentice|apprenticeship|co-?op|summer analyst|summer associate)\b", re.I)
 ENTRY = re.compile(r"\b(graduate|new grad|fresher|campus|university|entry[- ]level|early career|junior|associate|analyst|"
                    r"(?:sde|engineer|developer)\s*-?\s*(?:1|i)|0\s*-\s*[12] years?|officer|recruitment)\b", re.I)
-# India only: a job is kept only if its location names India or an Indian city/state.
+# Location rules (see in_india): India, fully-remote, or an Indian company's job with no location.
 INDIA = re.compile(r"india|\bind\b|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurugram|gurgaon|noida|delhi|ncr|"
                    r"kolkata|ahmedabad|jaipur|kochi|coimbatore|thiruvananthapuram|trivandrum|chandigarh|mohali|indore|"
                    r"vadodara|surat|nagpur|bhubaneswar|lucknow|mysore|mysuru|gandhinagar|thane|karnataka|telangana|"
                    r"maharashtra|tamil nadu|haryana|uttar pradesh|gujarat|kerala|west bengal", re.I)
+REMOTE = re.compile(r"remote|anywhere|worldwide|global|work from home|wfh|distributed", re.I)
+FOREIGN = re.compile(r"united states|\busa\b|america|latam|canada|united kingdom|\buk\b|england|london|ireland|dublin|"
+                     r"europe|emea|germany|berlin|munich|france|paris|spain|madrid|netherlands|amsterdam|poland|warsaw|"
+                     r"krakow|romania|czech|prague|portugal|lisbon|switzerland|zurich|sweden|stockholm|denmark|israel|"
+                     r"tel aviv|singapore|japan|tokyo|china|shanghai|beijing|hong kong|taiwan|korea|seoul|australia|"
+                     r"sydney|melbourne|new zealand|philippines|manila|vietnam|malaysia|indonesia|thailand|mexico|"
+                     r"brazil|argentina|colombia|chile|costa rica|uae|dubai|saudi|south africa|egypt|new york|\bnyc\b|"
+                     r"san francisco|bay area|silicon valley|seattle|austin|boston|chicago|toronto|vancouver|"
+                     r"mountain view|sunnyvale|palo alto|menlo park|san jose|redmond|los angeles|denver|atlanta|"
+                     r"washington|new jersey|california|texas|ontario|quebec|british columbia", re.I)
+US = re.compile(r"\bU\.S\.?|\bUS\b|\bUSA\b|\bCAN\b|,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|"
+                r"ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b")
 INDIA_CITY = re.compile(INDIA.pattern.replace("india|\\bind\\b|", ""), re.I)  # for scanning job pages
 LOCS_F = STATE / "locations.json"  # cache: job url -> location found on its page
 PAGE_NOISE = re.compile(r"\b(view|see|all|explore|browse|search|join|learn|teams?|life at|culture|blog|benefits)\b", re.I)
@@ -260,8 +272,19 @@ def title_ok(title):
     return bool(ROLE.search(title)) and not EXCLUDE.search(title)
 
 
-def in_india(j):
-    return bool(INDIA.search(j["loc"]))
+def foreign(text):
+    return bool(FOREIGN.search(text) or US.search(text))
+
+
+def in_india(j, indian_company=False):
+    loc, title = j["loc"], j["title"]
+    if INDIA.search(loc):
+        return True                                   # Bengaluru, Remote - India, "Hyderabad; Seattle"
+    if REMOTE.search(loc):
+        return not foreign(f"{loc} | {title}")        # fully remote yes, "Remote - US" no
+    if not loc and indian_company:
+        return not foreign(title)                     # Indian company, no location given: treat as India
+    return False                                      # abroad, or unknown at a foreign company
 
 
 def page_location(url):
@@ -277,21 +300,21 @@ def page_location(url):
     return m.group(0)[:60] if m else ""
 
 
-def fill_locations(results, cache):
-    """Give every no-location job that passes the title filter a location from its own page (cached)."""
-    todo = {j["url"] for *_, jobs, _e, _d in results if jobs for j in jobs
+def fill_locations(results, cache, indian):
+    """Foreign companies' jobs with no location: read the location from the job's own page (cached)."""
+    todo = {j["url"] for name, _a, _h, jobs, _e, _d in results if jobs and name not in indian for j in jobs
             if not j["loc"] and title_ok(j["title"]) and j["url"] not in cache}
     with ThreadPoolExecutor(12) as ex:
         for u, loc in zip(todo, ex.map(page_location, todo)):
             cache[u] = loc
-    for *_, jobs, _e, _d in results:
-        for j in jobs or []:
+    for name, _a, _h, jobs, _e, _d in results:
+        for j in (jobs if name not in indian else None) or []:
             if not j["loc"] and j["url"] in cache:
                 j["loc"] = cache[j["url"]]
 
 
-def keep(j):
-    return title_ok(j["title"]) and in_india(j)
+def keep(j, indian_company=False):
+    return title_ok(j["title"]) and in_india(j, indian_company)
 
 
 def kind(title):
@@ -379,7 +402,8 @@ def main():
     with ThreadPoolExecutor(12) as ex:
         results = list(ex.map(lambda c: run_company(c, detected), companies))
     loc_cache = load(LOCS_F, {})
-    fill_locations(results, loc_cache)
+    indian = {c["name"] for c in companies if c.get("hq") == "india"}
+    fill_locations(results, loc_cache, indian)
 
     status, new_keys, open_ids = [], [], set()
     for name, ats, how, jobs, err, det in results:
@@ -391,7 +415,7 @@ def main():
             continue
         hits = 0
         for j in jobs:
-            if not keep(j):
+            if not keep(j, name in indian):
                 continue
             hits += 1
             rec = seen.get(j["id"])
