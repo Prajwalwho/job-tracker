@@ -42,22 +42,13 @@ EXCLUDE = re.compile(r"\b(senior|sr|staff|principal|lead|manager|director|head|v
 INTERN = re.compile(r"\b(intern|interns|internship|trainee|apprentice|apprenticeship|co-?op|summer analyst|summer associate)\b", re.I)
 ENTRY = re.compile(r"\b(graduate|new grad|fresher|campus|university|entry[- ]level|early career|junior|associate|analyst|"
                    r"(?:sde|engineer|developer)\s*-?\s*(?:1|i)|0\s*-\s*[12] years?|officer|recruitment)\b", re.I)
-# Location rule: keep India, remote, and unknown locations; drop only roles that name another country or city.
+# India only: a job is kept only if its location names India or an Indian city/state.
 INDIA = re.compile(r"india|\bind\b|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurugram|gurgaon|noida|delhi|ncr|"
                    r"kolkata|ahmedabad|jaipur|kochi|coimbatore|thiruvananthapuram|trivandrum|chandigarh|mohali|indore|"
                    r"vadodara|surat|nagpur|bhubaneswar|lucknow|mysore|mysuru|gandhinagar|thane|karnataka|telangana|"
                    r"maharashtra|tamil nadu|haryana|uttar pradesh|gujarat|kerala|west bengal", re.I)
-FOREIGN = re.compile(r"united states|\busa\b|north america|latin america|south america|latam|canada|united kingdom|\buk\b|"
-                     r"england|london|ireland|dublin|europe|emea|germany|berlin|munich|france|paris|spain|madrid|"
-                     r"netherlands|amsterdam|poland|warsaw|krakow|romania|czech|prague|portugal|lisbon|switzerland|zurich|"
-                     r"sweden|stockholm|denmark|israel|tel aviv|singapore|japan|tokyo|china|shanghai|beijing|hong kong|"
-                     r"taiwan|korea|seoul|australia|sydney|melbourne|new zealand|philippines|manila|vietnam|malaysia|"
-                     r"indonesia|thailand|mexico|brazil|argentina|colombia|chile|costa rica|uae|dubai|saudi|south africa|"
-                     r"egypt|new york|\bnyc\b|san francisco|bay area|silicon valley|seattle|austin|boston|chicago|toronto|vancouver|"
-                     r"mountain view|sunnyvale|palo alto|menlo park|san jose|redmond|los angeles|denver|atlanta|"
-                     r"washington|new jersey|california|texas", re.I)
-US = re.compile(r"\bU\.S\.?|\bUS\b|\bUSA\b|,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|"
-                r"MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b")
+INDIA_CITY = re.compile(INDIA.pattern.replace("india|\\bind\\b|", ""), re.I)  # for scanning job pages
+LOCS_F = STATE / "locations.json"  # cache: job url -> location found on its page
 PAGE_NOISE = re.compile(r"\b(view|see|all|explore|browse|search|join|learn|teams?|life at|culture|blog|benefits)\b", re.I)
 WORKDAY_TERMS = ["intern", "software engineer", "developer", "graduate"]
 
@@ -270,11 +261,33 @@ def title_ok(title):
 
 
 def in_india(j):
-    """Keep India, remote and unknown locations; drop only roles tied to another country."""
-    if INDIA.search(j["loc"]):
-        return True
-    text = f'{j["loc"]} | {j["title"]}'
-    return not (FOREIGN.search(text) or US.search(text))
+    return bool(INDIA.search(j["loc"]))
+
+
+def page_location(url):
+    """For jobs listed without a location: open the job page and look for an Indian city."""
+    try:
+        r = requests.get(url, headers=UA, timeout=12)
+        r.raise_for_status()
+    except Exception:
+        return ""
+    t = re.sub(r"<(script|style)\b.*?</\1>", " ", r.text, flags=re.S | re.I)
+    t = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", t)).split())
+    m = INDIA_CITY.search(t) or re.search(r"location\W{0,20}[^.]{0,60}?\bindia\b", t, re.I)
+    return m.group(0)[:60] if m else ""
+
+
+def fill_locations(results, cache):
+    """Give every no-location job that passes the title filter a location from its own page (cached)."""
+    todo = {j["url"] for *_, jobs, _e, _d in results if jobs for j in jobs
+            if not j["loc"] and title_ok(j["title"]) and j["url"] not in cache}
+    with ThreadPoolExecutor(12) as ex:
+        for u, loc in zip(todo, ex.map(page_location, todo)):
+            cache[u] = loc
+    for *_, jobs, _e, _d in results:
+        for j in jobs or []:
+            if not j["loc"] and j["url"] in cache:
+                j["loc"] = cache[j["url"]]
 
 
 def keep(j):
@@ -365,6 +378,8 @@ def main():
 
     with ThreadPoolExecutor(12) as ex:
         results = list(ex.map(lambda c: run_company(c, detected), companies))
+    loc_cache = load(LOCS_F, {})
+    fill_locations(results, loc_cache)
 
     status, new_keys, open_ids = [], [], set()
     for name, ats, how, jobs, err, det in results:
@@ -398,6 +413,7 @@ def main():
     (ROOT / "STATUS.md").write_text(render_status(status, meta))
     SEEN_F.write_text(json.dumps(seen, indent=1, sort_keys=True, ensure_ascii=False))
     DETECT_F.write_text(json.dumps(detected, indent=1, sort_keys=True))
+    LOCS_F.write_text(json.dumps(loc_cache, indent=1, sort_keys=True))
 
     fresh = [seen[k] for k in new_keys if seen[k]["kind"] in ("intern", "entry")]
     print(f"{n_ok}/{len(companies)} companies ok, {len(new_keys)} new matches ({len(fresh)} intern/entry)")
