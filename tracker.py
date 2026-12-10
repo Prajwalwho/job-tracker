@@ -27,13 +27,14 @@ REDETECT_DAYS = 7
 
 # ---------------- what counts as a match (edit freely) ----------------
 ROLE = re.compile(r"\b(software|sde|swe|developer|backend|back[- ]end|full[- ]?stack|programmer|engineer|engineering|"
-                  r"technology analyst|c\+\+|java|golang|python|platform|infrastructure|sre|devops|quant(?:itative)? developer)\b", re.I)
+                  r"technology analyst|c\+\+|java|golang|python|platform|infrastructure|sre|devops|quant(?:itative)? developer|"
+                  r"it officer|specialist officer|specialist cadre|information technology)\b", re.I)
 EXCLUDE = re.compile(r"\b(senior|sr|staff|principal|lead|manager|director|head|vp|vice president|architect|distinguished|"
-                     r"(?:sde|engineer|developer)\s*-?\s*(?:ii|iii|iv|2|3|4)|sales|marketing|recruit\w*|account\w*|legal|"
+                     r"(?:sde|engineer|developer)\s*-?\s*(?:ii|iii|iv|2|3|4)|sales|marketing|recruiter|recruiting|talent acquisition|account\w*|legal|"
                      r"mechanical|civil|electrical|analog|rf|layout|verification|validation|hardware|manufacturing|physical design)\b", re.I)
 INTERN = re.compile(r"\b(intern|interns|internship|trainee|apprentice|apprenticeship|co-?op|summer analyst|summer associate)\b", re.I)
 ENTRY = re.compile(r"\b(graduate|new grad|fresher|campus|university|entry[- ]level|early career|junior|associate|analyst|"
-                   r"(?:sde|engineer|developer)\s*-?\s*(?:1|i)|0\s*-\s*[12] years?)\b", re.I)
+                   r"(?:sde|engineer|developer)\s*-?\s*(?:1|i)|0\s*-\s*[12] years?|officer|recruitment)\b", re.I)
 PLACE = re.compile(r"india|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurugram|gurgaon|noida|delhi|ncr|kolkata|"
                    r"ahmedabad|jaipur|kochi|coimbatore|thiruvananthapuram|remote|anywhere|apac|\d+\s+locations", re.I)
 PAGE_NOISE = re.compile(r"\b(view|see|all|explore|browse|search|join|learn|teams?|life at|culture|blog|benefits)\b", re.I)

@@ -212,3 +212,54 @@
 - {name: HCLTech, tier: T4, careers: "https://www.hcltech.com/careers"}
 - {name: Tech Mahindra, tier: T4, careers: "https://careers.techmahindra.com/"}
 - {name: Accolite (Bounteous), tier: T4, careers: "https://www.bounteous.com/careers/"}
+
+# ---------- More finance companies with in-house tech teams (from the 200-company finance list) ----------
+# Broking, wealth and AMCs
+- {name: Motilal Oswal, tier: Markets, careers: "https://www.motilaloswalgroup.com/careers"}
+- {name: ICICI Securities, tier: Markets, careers: "https://www.icicisecurities.com/careers"}
+- {name: IIFL, tier: Markets, careers: "https://www.iifl.com/careers"}
+- {name: JM Financial, tier: Markets, careers: "https://www.jmfl.com/careers"}
+- {name: Nuvama Wealth, tier: Markets, careers: "https://www.nuvamawealth.com/careers"}
+- {name: 360 ONE WAM, tier: Markets, careers: "https://www.360.one/careers"}
+- {name: Edelweiss, tier: Markets, careers: "https://www.edelweissfin.com/careers"}
+- {name: Aditya Birla Capital, tier: Markets, careers: "https://www.adityabirlacapital.com/careers"}
+- {name: Franklin Templeton India, tier: Bank, careers: "https://www.franklintempleton.com/careers"}
+- {name: Invesco India, tier: Bank, careers: "https://careers.invesco.com/"}
+- {name: NJ India Invest, tier: Markets, careers: "https://www.njgroup.in/"}
+- {name: Dezerv, tier: Fintech, careers: "https://www.dezerv.in/careers/"}
+- {name: Scripbox, tier: Fintech, careers: "https://scripbox.com/careers"}
+- {name: Kissht, tier: Fintech, careers: "https://kissht.com/careers"}
+- {name: Aranca, tier: FinData, careers: "https://www.aranca.com/careers"}
+# Indian banks (government banks hire IT officers through exam notifications on these pages)
+- {name: State Bank of India, tier: Bank, careers: "https://sbi.co.in/web/careers"}
+- {name: Bank of Baroda, tier: Bank, careers: "https://www.bankofbaroda.in/career"}
+- {name: Punjab National Bank, tier: Bank, careers: "https://www.pnbindia.in/Recruitments.aspx"}
+- {name: IndusInd Bank, tier: Bank, careers: "https://www.indusind.com/in/en/careers.html"}
+- {name: Yes Bank, tier: Bank, careers: "https://www.yesbank.in/about-us/careers"}
+- {name: IDFC FIRST Bank, tier: Bank, careers: "https://www.idfcfirstbank.com/careers"}
+- {name: Federal Bank, tier: Bank, careers: "https://www.federalbank.co.in/careers"}
+- {name: RBL Bank, tier: Bank, careers: "https://www.rblbank.com/careers"}
+- {name: AU Small Finance Bank, tier: Bank, careers: "https://www.aubank.in/careers"}
+# NBFCs and lenders
+- {name: Bajaj Finance, tier: NBFC, careers: "https://www.bajajfinserv.in/careers"}
+- {name: Piramal Finance, tier: NBFC, careers: "https://www.piramalfinance.com/careers"}
+- {name: Tata Capital, tier: NBFC, careers: "https://www.tatacapital.com/careers.html"}
+- {name: Cholamandalam Finance, tier: NBFC, careers: "https://www.cholamandalam.com/careers"}
+- {name: Mahindra Finance, tier: NBFC, careers: "https://www.mahindrafinance.com/careers"}
+- {name: L&T Finance, tier: NBFC, careers: "https://www.ltfs.com/careers"}
+- {name: Shriram Finance, tier: NBFC, careers: "https://www.shriramfinance.in/careers"}
+- {name: Poonawalla Fincorp, tier: NBFC, careers: "https://poonawallafincorp.com/careers"}
+- {name: Hero FinCorp, tier: NBFC, careers: "https://www.herofincorp.com/careers"}
+- {name: InCred, tier: NBFC, careers: "https://www.incred.com/careers/"}
+- {name: Credit Saison India, tier: NBFC, careers: "https://www.creditsaison.in/careers"}
+- {name: UGRO Capital, tier: NBFC, careers: "https://www.ugrocapital.com/careers"}
+- {name: Vivriti Capital, tier: NBFC, careers: "https://www.vivriticapital.com/careers"}
+- {name: Northern Arc, tier: NBFC, careers: "https://www.northernarc.com/careers"}
+# Insurance and consulting
+- {name: ICICI Lombard, tier: Insurance, careers: "https://www.icicilombard.com/careers"}
+- {name: Go Digit Insurance, tier: Insurance, careers: "https://www.godigit.com/careers"}
+- {name: Star Health Insurance, tier: Insurance, careers: "https://www.starhealth.in/careers"}
+- {name: SBI Life Insurance, tier: Insurance, careers: "https://www.sbilife.co.in/en/about-us/careers"}
+- {name: LIC, tier: Insurance, careers: "https://licindia.in/careers"}
+- {name: Grant Thornton Bharat, tier: Consulting, careers: "https://www.grantthornton.in/careers/"}
+- {name: Nexdigm, tier: Consulting, careers: "https://www.nexdigm.com/careers/"}
