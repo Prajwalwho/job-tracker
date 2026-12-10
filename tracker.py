@@ -9,7 +9,10 @@ import hashlib
 import html
 import json
 import os
+import random
 import re
+import threading
+import time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urljoin
@@ -21,7 +24,11 @@ ROOT = Path(__file__).resolve().parent
 STATE = ROOT / "state"
 SEEN_F, DETECT_F = STATE / "seen.json", STATE / "detected.json"
 IST = dt.timezone(dt.timedelta(hours=5, minutes=30))
-UA = {"User-Agent": "Mozilla/5.0 (compatible; personal-job-tracker/1.0)"}
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                    "Chrome/131.0.0.0 Safari/537.36",
+      "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
+      "Accept-Language": "en-US,en;q=0.9"}
+WD_SLOTS = threading.Semaphore(2)  # Workday rate-limits hard, so at most 2 requests at a time
 TIMEOUT = 25
 REDETECT_DAYS = 7
 
@@ -35,8 +42,22 @@ EXCLUDE = re.compile(r"\b(senior|sr|staff|principal|lead|manager|director|head|v
 INTERN = re.compile(r"\b(intern|interns|internship|trainee|apprentice|apprenticeship|co-?op|summer analyst|summer associate)\b", re.I)
 ENTRY = re.compile(r"\b(graduate|new grad|fresher|campus|university|entry[- ]level|early career|junior|associate|analyst|"
                    r"(?:sde|engineer|developer)\s*-?\s*(?:1|i)|0\s*-\s*[12] years?|officer|recruitment)\b", re.I)
-PLACE = re.compile(r"india|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurugram|gurgaon|noida|delhi|ncr|kolkata|"
-                   r"ahmedabad|jaipur|kochi|coimbatore|thiruvananthapuram|remote|anywhere|apac|\d+\s+locations", re.I)
+# Location rule: keep India, remote, and unknown locations; drop only roles that name another country or city.
+INDIA = re.compile(r"india|\bind\b|bengaluru|bangalore|hyderabad|pune|mumbai|chennai|gurugram|gurgaon|noida|delhi|ncr|"
+                   r"kolkata|ahmedabad|jaipur|kochi|coimbatore|thiruvananthapuram|trivandrum|chandigarh|mohali|indore|"
+                   r"vadodara|surat|nagpur|bhubaneswar|lucknow|mysore|mysuru|gandhinagar|thane|karnataka|telangana|"
+                   r"maharashtra|tamil nadu|haryana|uttar pradesh|gujarat|kerala|west bengal", re.I)
+FOREIGN = re.compile(r"united states|\busa\b|north america|latin america|south america|latam|canada|united kingdom|\buk\b|"
+                     r"england|london|ireland|dublin|europe|emea|germany|berlin|munich|france|paris|spain|madrid|"
+                     r"netherlands|amsterdam|poland|warsaw|krakow|romania|czech|prague|portugal|lisbon|switzerland|zurich|"
+                     r"sweden|stockholm|denmark|israel|tel aviv|singapore|japan|tokyo|china|shanghai|beijing|hong kong|"
+                     r"taiwan|korea|seoul|australia|sydney|melbourne|new zealand|philippines|manila|vietnam|malaysia|"
+                     r"indonesia|thailand|mexico|brazil|argentina|colombia|chile|costa rica|uae|dubai|saudi|south africa|"
+                     r"egypt|new york|\bnyc\b|san francisco|bay area|silicon valley|seattle|austin|boston|chicago|toronto|vancouver|"
+                     r"mountain view|sunnyvale|palo alto|menlo park|san jose|redmond|los angeles|denver|atlanta|"
+                     r"washington|new jersey|california|texas", re.I)
+US = re.compile(r"\bU\.S\.?|\bUS\b|\bUSA\b|,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|"
+                r"MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b")
 PAGE_NOISE = re.compile(r"\b(view|see|all|explore|browse|search|join|learn|teams?|life at|culture|blog|benefits)\b", re.I)
 WORKDAY_TERMS = ["intern", "software engineer", "developer", "graduate"]
 
@@ -113,19 +134,29 @@ def smartrecruiters(slug):
             return out
 
 
+def wd_call(method, url, body=None):
+    """One Workday request, throttled, retried with backoff on 429."""
+    for attempt in range(5):
+        with WD_SLOTS:
+            r = requests.request(method, url, json=body, headers={**UA, "Accept": "application/json"}, timeout=TIMEOUT)
+            time.sleep(1)
+        if r.status_code != 429:
+            r.raise_for_status()
+            return r.json()
+        time.sleep(int(r.headers.get("Retry-After") or 0) or 5 * 2 ** attempt + random.random() * 3)
+    r.raise_for_status()
+
+
 def workday(url):
     m = re.match(r"https://([\w-]+)\.(wd\d+)\.myworkdayjobs\.com/(?:[a-z]{2}-[A-Z]{2}/)?([\w-]+)", url)
     tenant, wd, site = m.groups()
     host = f"https://{tenant}.{wd}.myworkdayjobs.com"
-    api = f"{host}/wday/cxs/{tenant}/{site}/jobs"
+    api = f"{host}/wday/cxs/{tenant}/{site}"
     out = {}
     for q in WORKDAY_TERMS:
         off, total = 0, None
-        while off < 200:
-            r = requests.post(api, json={"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q},
-                              headers=UA, timeout=TIMEOUT)
-            r.raise_for_status()
-            d = r.json()
+        while off < 100:
+            d = wd_call("POST", f"{api}/jobs", {"appliedFacets": {}, "limit": 20, "offset": off, "searchText": q})
             total = total or d.get("total", 0)
             posts = d.get("jobPostings", [])
             for j in posts:
@@ -134,6 +165,14 @@ def workday(url):
             off += 20
             if not posts or off >= total:
                 break
+    # "3 Locations" hides the cities, so open those jobs to read the real list (only for matching titles).
+    for p, j in out.items():
+        if re.match(r"\d+\s+locations", j["loc"], re.I) and title_ok(j["title"]):
+            try:
+                info = wd_call("GET", f"{api}{p}").get("jobPostingInfo", {})
+                j["loc"] = "; ".join(x for x in [info.get("location"), *(info.get("additionalLocations") or [])] if x)
+            except Exception:
+                pass
     return list(out.values())
 
 
@@ -196,7 +235,7 @@ def detect(c):
                 found = FETCH[ats](cand)
             except Exception:
                 continue
-            if any(PLACE.search(j["loc"]) for j in found):
+            if any(INDIA.search(j["loc"]) for j in found):
                 return {"ats": ats, "slug": cand, "how": "guessed, verify it is the right company", "at": stamp}
     return {"ats": "page", "slug": None, "how": "scanning careers page links", "at": stamp}
 
@@ -226,8 +265,20 @@ def run_company(c, detected):
 
 
 # ---------------- filtering ----------------
+def title_ok(title):
+    return bool(ROLE.search(title)) and not EXCLUDE.search(title)
+
+
+def in_india(j):
+    """Keep India, remote and unknown locations; drop only roles tied to another country."""
+    if INDIA.search(j["loc"]):
+        return True
+    text = f'{j["loc"]} | {j["title"]}'
+    return not (FOREIGN.search(text) or US.search(text))
+
+
 def keep(j):
-    return bool(ROLE.search(j["title"])) and not EXCLUDE.search(j["title"]) and (not j["loc"] or bool(PLACE.search(j["loc"])))
+    return title_ok(j["title"]) and in_india(j)
 
 
 def kind(title):
