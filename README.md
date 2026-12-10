@@ -1,7 +1,7 @@
 # 🎯 SDE & Backend Job Tracker
 
-Updated **10 Dec 2026, 05:57 PM IST** · 168/239 companies checked ·
-13 internships · 12 entry-level · 255 other
+Updated **10 Dec 2026, 06:15 PM IST** · 166/239 companies checked ·
+13 internships · 12 entry-level · 254 other
 
 Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-company details: [STATUS.md](STATUS.md)
 
@@ -73,21 +73,21 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:48 PM | Databricks | [Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002) | Belgrade, Serbia |
 | 🆕 10 Dec 05:48 PM | Stripe | [Full Stack Engineer, Developer & End User Experience Platform](https://stripe.com/jobs/search?gh_jid=6567104) | N/A |
 | 🆕 10 Dec 05:48 PM | Palantir | [Forward Deployed Software Engineer](https://jobs.lever.co/palantir/98b81271-9e15-40b7-8dce-0c62f24702f9) | Vilnius, Lithuania |
-| 🆕 10 Dec 05:48 PM | Salesforce | [Forward Deployed Engineer - Norway](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer---Norway_JR364074) | Norway - Oslo |
-| 🆕 10 Dec 05:48 PM | Salesforce | [Forward Deployed Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Austria---Vienna/Forward-Deployed-Engineer_JR369314) | Austria - Vienna |
-| 🆕 10 Dec 05:48 PM | Intuit | [Information Technology](https://jobs.intuit.com/category/information-technology-jobs/27595/68347/1) | — |
-| 🆕 10 Dec 05:48 PM | Synopsys | [Salesforce Developer](https://careers.synopsys.com/job/bengaluru/salesforce-developer/44408/103243255312) | — |
-| 🆕 10 Dec 05:48 PM | HP | [Data & Information Technology](https://apply.hp.com/careers?start=0&pid=23539539&sort_by=timestamp&filter_job_category=data+%26+information+technology) | — |
-| 🆕 10 Dec 05:48 PM | upGrad | [MBA In Information Technology](https://www.upgrad.com/mba-course/mba-in-information-technology/) | — |
-| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Our Digital Lending Platform Partners](https://www.adityabirlacapital.com/loans/our-digital-lending-platform-partners) | — |
-| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Portfolio Track Bring your assets and liabilities under one platform](https://www.adityabirlacapital.com/abcd/portfolio-tracker) | — |
-| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Registration Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/NationalPensionSystem.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
-| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Contribute Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/InitialExistingUser.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
-| 🆕 10 Dec 05:48 PM | RBL Bank | [Agriculture Infrastructure Fund](https://www.rbl.bank.in:443/business-banking/government-sponsored-scheme/agriculture-infrastructure-fund) | — |
-| 🆕 10 Dec 05:48 PM | Tata Capital | [Real Estate Developer Finance](https://www.tatacapital.com/corporate/construction-finance.html) | — |
 | 🆕 10 Dec 05:48 PM | SBI Life Insurance | [Mr. Abhijit Gulanikar President – Operations & Information Technology](https://www.sbilife.co.in/about/leadership-team/mr-abhijit-gulanikar) | — |
-| 🆕 10 Dec 05:48 PM | LIC | [Information Technology and LIC](https://licindia.in/web/guest/information-technology-and-lic) | — |
+| 🆕 10 Dec 05:48 PM | upGrad | [MBA In Information Technology](https://www.upgrad.com/mba-course/mba-in-information-technology/) | — |
+| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Contribute Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/InitialExistingUser.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
+| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Portfolio Track Bring your assets and liabilities under one platform](https://www.adityabirlacapital.com/abcd/portfolio-tracker) | — |
+| 🆕 10 Dec 05:48 PM | HP | [Data & Information Technology](https://apply.hp.com/careers?start=0&pid=23539539&sort_by=timestamp&filter_job_category=data+%26+information+technology) | — |
+| 🆕 10 Dec 05:48 PM | Intuit | [Information Technology](https://jobs.intuit.com/category/information-technology-jobs/27595/68347/1) | — |
+| 🆕 10 Dec 05:48 PM | Tata Capital | [Real Estate Developer Finance](https://www.tatacapital.com/corporate/construction-finance.html) | — |
+| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Our Digital Lending Platform Partners](https://www.adityabirlacapital.com/loans/our-digital-lending-platform-partners) | — |
+| 🆕 10 Dec 05:48 PM | RBL Bank | [Agriculture Infrastructure Fund](https://www.rbl.bank.in:443/business-banking/government-sponsored-scheme/agriculture-infrastructure-fund) | — |
 | 🆕 10 Dec 05:48 PM | Nexdigm | [Infrastructure Set-Up](https://www.nexdigm.com/strategic-initiatives/infrastructure-set-up/) | — |
+| 🆕 10 Dec 05:48 PM | LIC | [Information Technology and LIC](https://licindia.in/web/guest/information-technology-and-lic) | — |
+| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Registration Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/NationalPensionSystem.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
+| 🆕 10 Dec 05:48 PM | Synopsys | [Salesforce Developer](https://careers.synopsys.com/job/bengaluru/salesforce-developer/44408/103243255312) | — |
+| 🆕 10 Dec 05:48 PM | Salesforce | [Forward Deployed Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Austria---Vienna/Forward-Deployed-Engineer_JR369314) | Austria - Vienna |
+| 🆕 10 Dec 05:48 PM | Salesforce | [Forward Deployed Engineer - Norway](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer---Norway_JR364074) | Norway - Oslo |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10561005/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10561007/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, WW Services Tech](https://www.amazon.jobs/en/jobs/10557470/software-development-engineer-ww-services-tech) | Hyderabad, Telangana, IND |
@@ -125,7 +125,6 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Amazon | [System Development Engineer](https://www.amazon.jobs/en/jobs/10624106/system-development-engineer) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10624127/software-development-engineer) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [System Development Engineer, AFT Support](https://www.amazon.jobs/en/jobs/10624548/system-development-engineer-aft-support) | Hyderabad, Telangana, IND |
-| 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Seller and AM GenAI Tools](https://www.amazon.jobs/en/jobs/10622890/software-development-engineer-seller-and-am-genai-tools) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Device OS](https://www.amazon.jobs/en/jobs/10622919/software-development-engineer-device-os) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engg II, Project Tez](https://www.amazon.jobs/en/jobs/10622922/software-development-engg-ii-project-tez) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Vendor Experience](https://www.amazon.jobs/en/jobs/10622990/software-development-engineer-vendor-experience) | Bengaluru, Karnataka, IND |

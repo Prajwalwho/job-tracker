@@ -41,11 +41,12 @@
 | ❌ IndusInd Bank | [link](https://www.indusind.com/in/en/careers.html) | page (scanning careers page links) | — | — | page: HTTPSConnectionPool(host='www.indusind.com', port=443): Max retries exceeded with url: /in/en/careers.html (Caused by Na |
 | ❌ Info Edge (Naukri) | [link](https://careers.infoedge.in/) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://careers.infoedge.com/ |
 | ❌ Infosys | [link](https://career.infosys.com/) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://career.infosys.com/ |
-| ❌ Invesco India | [link](https://careers.invesco.com/) | workday (found on careers page) | — | — | workday: 429 Client Error: Too Many Requests for url: https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs |
+| ❌ Invesco India | [link](https://careers.invesco.com/) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://careers.invesco.com/ |
 | ❌ Junglee Games | [link](https://www.jungleegames.com/careers) | page (scanning careers page links) | — | — | page: 404 Client Error: Not Found for url: https://www.jungleegames.com/careers |
 | ❌ Kissht | [link](https://kissht.com/careers) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://kissht.com/careers |
 | ❌ Kotak Mahindra Bank | [link](https://www.kotak.com/en/careers.html) | page (scanning careers page links) | — | — | page: 404 Client Error: Not Found for url: https://www.kotak.bank.in/en/careers.html |
 | ❌ Lenskart | [link](https://www.lenskart.com/careers) | page (scanning careers page links) | — | — | page: 404 Client Error: Not Found for url: https://www.lenskart.com/en-us/careers |
+| ❌ LIC | [link](https://licindia.in/careers) | page (scanning careers page links) | — | — | page: HTTPSConnectionPool(host='licindia.in', port=443): Read timed out. (read timeout=25) |
 | ❌ Mastercard | [link](https://careers.mastercard.com/) | workday (found on careers page) | — | — | pinned workday: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCaree; workday: 429 Client Error: Too Many Requests for url: https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCaree |
 | ❌ MCX | [link](https://www.mcxindia.com/careers) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://www.mcxindia.com/careers |
 | ❌ Meta | [link](https://www.metacareers.com/jobs) | page (scanning careers page links) | — | — | page: 400 Client Error: Bad Request for url: https://www.metacareers.com/jobs |
@@ -57,6 +58,7 @@
 | Nvidia | [link](https://www.nvidia.com/en-us/about-nvidia/careers/) | page (scanning careers page links) | 20 | 19 | pinned workday: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi |
 | ❌ Ola | [link](https://www.olacabs.com/careers) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://www.olacabs.com/careers |
 | ❌ Palo Alto Networks | [link](https://jobs.paloaltonetworks.com/) | workday (found on careers page) | — | — | workday: 429 Client Error: Too Many Requests for url: https://paloaltonetworks.wd5.myworkdayjobs.com/wday/cxs/paloaltonetworks/pa |
+| ❌ Paytm | [link](https://paytm.com/careers/) | lever (found on careers page) | — | — | lever: 502 Server Error: Bad Gateway for url: https://api.lever.co/v0/postings/paytm?mode=json |
 | ❌ PayU | [link](https://corporate.payu.com/careers/) | page (scanning careers page links) | — | — | page: 403 Client Error: Forbidden for url: https://corporate.payu.com/careers/ |
 | PhonePe | [link](https://www.phonepe.com/careers/) | page (scanning careers page links) | 1 | 1 | pinned greenhouse: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/phonepe/jobs |
 | ❌ Policybazaar (PB Fintech) | [link](https://www.pbfintech.in/careers/) | page (scanning careers page links) | — | — | page: 404 Client Error: Not Found for url: https://www.pbfintech.in/careers/ |
@@ -83,8 +85,8 @@
 | ❌ Zendesk | [link](https://www.zendesk.com/jobs/) | workday (found on careers page) | — | — | workday: 429 Client Error: Too Many Requests for url: https://zendesk.wd1.myworkdayjobs.com/wday/cxs/zendesk/zendesk/jobs |
 | Accolite (Bounteous) | [link](https://www.bounteous.com/careers/) | page (scanning careers page links) | 1 | 1 |  |
 | Aditya Birla Capital | [link](https://www.adityabirlacapital.com/careers) | page (scanning careers page links) | 2 | 2 |  |
-| Airbnb | [link](https://careers.airbnb.com/) | greenhouse (pinned) | 182 | 1 |  |
-| Amazon | [link](https://www.amazon.jobs/en/) | amazon (pinned) | 190 | 53 |  |
+| Airbnb | [link](https://careers.airbnb.com/) | greenhouse (pinned) | 184 | 1 |  |
+| Amazon | [link](https://www.amazon.jobs/en/) | amazon (pinned) | 190 | 52 |  |
 | ⚠️ American Express | [link](https://www.americanexpress.com/en-us/careers/) | page (scanning careers page links) | 0 | 0 |  |
 | Angel One | [link](https://www.angelone.in/careers) | page (scanning careers page links) | 3 | 3 |  |
 | Apple | [link](https://jobs.apple.com/en-in/search) | page (scanning careers page links) | 7 | 5 |  |
@@ -127,7 +129,7 @@
 | ⚠️ Flipkart | [link](https://www.flipkartcareers.com/) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Franklin Templeton India | [link](https://www.franklintempleton.com/careers) | page (scanning careers page links) | 0 | 0 |  |
 | Freshworks | [link](https://www.freshworks.com/company/careers/) | smartrecruiters (found on careers page) | 23 | 0 |  |
-| Gen Digital (NortonLifeLock) | [link](https://careers.gendigital.com/) | ashby (guessed, verify it is the right company) | 83 | 4 |  |
+| Gen Digital (NortonLifeLock) | [link](https://careers.gendigital.com/) | ashby (guessed, verify it is the right company) | 82 | 4 |  |
 | GitHub | [link](https://github.com/about/careers) | page (scanning careers page links) | 2 | 2 |  |
 | ⚠️ Goldman Sachs | [link](https://higher.gs.com/) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Google | [link](https://www.google.com/about/careers/applications/jobs/results/?location=India) | page (scanning careers page links) | 0 | 0 |  |
@@ -158,7 +160,6 @@
 | ⚠️ Kroll | [link](https://careers.kroll.com/) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ L&T Finance | [link](https://www.ltfs.com/careers) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Lendingkart | [link](https://www.lendingkart.com/careers/) | page (scanning careers page links) | 0 | 0 |  |
-| LIC | [link](https://licindia.in/careers) | page (scanning careers page links) | 1 | 1 |  |
 | LinkedIn | [link](https://careers.linkedin.com/) | lever (guessed, verify it is the right company) | 23 | 2 |  |
 | ⚠️ Livspace | [link](https://www.livspace.com/in/careers) | page (scanning careers page links) | 0 | 0 |  |
 | Lyft | [link](https://www.lyft.com/careers) | greenhouse (pinned) | 142 | 0 |  |
@@ -189,7 +190,6 @@
 | ⚠️ Nykaa | [link](https://careers.nykaa.com/) | page (scanning careers page links) | 0 | 0 |  |
 | Palantir | [link](https://www.palantir.com/careers/) | lever (pinned) | 309 | 1 |  |
 | ⚠️ PayPal | [link](https://careers.pypl.com/) | page (scanning careers page links) | 0 | 0 |  |
-| Paytm | [link](https://paytm.com/careers/) | lever (found on careers page) | 189 | 2 |  |
 | Perfios | [link](https://www.perfios.com/careers) | page (scanning careers page links) | 4 | 3 |  |
 | Pine Labs | [link](https://www.pinelabs.com/careers) | page (scanning careers page links) | 2 | 2 |  |
 | ⚠️ Piramal Finance | [link](https://www.piramalfinance.com/careers) | page (scanning careers page links) | 0 | 0 |  |
@@ -197,12 +197,12 @@
 | ⚠️ Practo | [link](https://www.practo.com/company/careers) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Publicis Sapient | [link](https://careers.publicissapient.com/) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Qualcomm | [link](https://careers.qualcomm.com/) | page (scanning careers page links) | 0 | 0 |  |
-| Razorpay | [link](https://razorpay.com/jobs/) | greenhouse (found on careers page) | 22 | 0 |  |
+| Razorpay | [link](https://razorpay.com/jobs/) | greenhouse (found on careers page) | 23 | 0 |  |
 | RBL Bank | [link](https://www.rblbank.com/careers) | page (scanning careers page links) | 1 | 1 |  |
 | Rippling | [link](https://www.rippling.com/careers) | page (scanning careers page links) | 3 | 3 |  |
 | Robinhood | [link](https://careers.robinhood.com/) | greenhouse (pinned) | 184 | 0 |  |
 | Salesforce | [link](https://careers.salesforce.com/) | workday (pinned) | 282 | 13 |  |
-| Samsara | [link](https://www.samsara.com/company/careers) | greenhouse (pinned) | 310 | 0 |  |
+| Samsara | [link](https://www.samsara.com/company/careers) | greenhouse (pinned) | 311 | 0 |  |
 | SAP | [link](https://jobs.sap.com/) | page (scanning careers page links) | 1 | 1 |  |
 | SBI Life Insurance | [link](https://www.sbilife.co.in/en/about-us/careers) | page (scanning careers page links) | 1 | 1 |  |
 | ServiceNow | [link](https://careers.servicenow.com/) | page (scanning careers page links) | 1 | 1 |  |
@@ -212,13 +212,13 @@
 | ⚠️ Siemens EDA (Mentor) | [link](https://jobs.siemens.com/) | page (scanning careers page links) | 0 | 0 |  |
 | Slice | [link](https://www.sliceit.com/careers) | greenhouse (guessed, verify it is the right company) | 9 | 0 |  |
 | ⚠️ Snap | [link](https://careers.snap.com/) | page (scanning careers page links) | 0 | 0 |  |
-| Snowflake | [link](https://careers.snowflake.com/) | ashby (guessed, verify it is the right company) | 411 | 3 |  |
+| Snowflake | [link](https://careers.snowflake.com/) | ashby (guessed, verify it is the right company) | 410 | 3 |  |
 | ⚠️ Societe Generale | [link](https://careers.societegenerale.com/) | page (scanning careers page links) | 0 | 0 |  |
 | Spotify | [link](https://www.lifeatspotify.com/jobs) | lever (pinned) | 0 | 0 |  |
 | ⚠️ Standard Chartered | [link](https://www.sc.com/en/careers/) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Star Health Insurance | [link](https://www.starhealth.in/careers) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ State Bank of India | [link](https://sbi.co.in/web/careers) | page (scanning careers page links) | 0 | 0 |  |
-| Stripe | [link](https://stripe.com/jobs/search) | greenhouse (pinned) | 738 | 27 |  |
+| Stripe | [link](https://stripe.com/jobs/search) | greenhouse (pinned) | 737 | 27 |  |
 | ⚠️ Swiggy | [link](https://careers.swiggy.com/) | page (scanning careers page links) | 0 | 0 |  |
 | Synopsys | [link](https://careers.synopsys.com/) | page (scanning careers page links) | 8 | 5 |  |
 | ⚠️ Tata 1mg | [link](https://www.1mg.com/jobs) | page (scanning careers page links) | 0 | 0 |  |
@@ -240,6 +240,6 @@
 | ⚠️ Yahoo | [link](https://www.yahooinc.com/careers) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Zepto | [link](https://www.zeptonow.com/careers) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Zerodha | [link](https://zerodha.com/careers/) | page (scanning careers page links) | 0 | 0 |  |
-| Zeta | [link](https://www.zeta.tech/in/careers/) | lever (guessed, verify it is the right company) | 36 | 1 |  |
+| Zeta | [link](https://www.zeta.tech/in/careers/) | lever (guessed, verify it is the right company) | 37 | 1 |  |
 | ⚠️ Zoho | [link](https://www.zoho.com/careers/) | page (scanning careers page links) | 0 | 0 |  |
 | ⚠️ Zomato (Eternal) | [link](https://www.zomato.com/careers) | page (scanning careers page links) | 0 | 0 |  |
