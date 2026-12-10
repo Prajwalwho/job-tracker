@@ -1,0 +1,1132 @@
+{
+ "Accenture": {
+  "at": "2026-12-10T11:55:06+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers"
+ },
+ "Accolite (Bounteous)": {
+  "at": "2026-12-10T11:55:08+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Adidas": {
+  "at": "2026-12-10T11:55:02+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Adobe": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Airtel": {
+  "at": "2026-12-10T11:54:59+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Akamai": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "American Express": {
+  "at": "2026-12-10T11:54:41+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Angel One": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Apex Group": {
+  "at": "2026-12-10T11:54:46+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://theapexgroup.wd3.myworkdayjobs.com/apexgroupcareers"
+ },
+ "Apple": {
+  "at": "2026-12-10T11:54:49+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Arista Networks": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Atlassian": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Autodesk": {
+  "at": "2026-12-10T11:54:54+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Axis Bank": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "BNP Paribas": {
+  "at": "2026-12-10T11:54:40+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "BNY": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "BSE": {
+  "at": "2026-12-10T11:54:43+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Bank of America": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://ghr.wd1.myworkdayjobs.com/en-us/lateral-us"
+ },
+ "BankBazaar": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Barclays": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays"
+ },
+ "BharatPe": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "BigBasket": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "BlackRock": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Blinkit": {
+  "at": "2026-12-10T11:55:02+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Block (Square)": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "greenhouse",
+  "how": "guessed, verify it is the right company",
+  "slug": "block"
+ },
+ "Bloomberg": {
+  "at": "2026-12-10T11:54:46+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Broadcom (VMware)": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Buyhatke": {
+  "at": "2026-12-10T11:55:06+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "C2FO": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "CDSL": {
+  "at": "2026-12-10T11:54:43+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "CRED": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "lever",
+  "how": "guessed, verify it is the right company",
+  "slug": "cred"
+ },
+ "CRISIL": {
+  "at": "2026-12-10T11:54:45+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Cadence": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Capgemini": {
+  "at": "2026-12-10T11:55:06+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Cars24": {
+  "at": "2026-12-10T11:55:02+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Cashfree Payments": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Chargebee": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Cisco (incl. Splunk)": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Citco": {
+  "at": "2026-12-10T11:54:46+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Citi": {
+  "at": "2026-12-10T11:54:40+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://citi.wd5.myworkdayjobs.com/en-US/2"
+ },
+ "Cleartrip": {
+  "at": "2026-12-10T11:55:03+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "CleverTap": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Cloud Software Group (Citrix)": {
+  "at": "2026-12-10T11:54:54+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Cloudera": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://cloudera.wd5.myworkdayjobs.com/External_Career"
+ },
+ "Cult.fit": {
+  "at": "2026-12-10T11:55:01+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "DBS Bank": {
+  "at": "2026-12-10T11:54:41+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://dbs.wd3.myworkdayjobs.com/DBS_Careers"
+ },
+ "Delhivery": {
+  "at": "2026-12-10T11:54:59+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Deloitte India": {
+  "at": "2026-12-10T11:54:47+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Deutsche Bank": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Dream11 (Dream Sports)": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "lever",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "dreamsports"
+ },
+ "EY": {
+  "at": "2026-12-10T11:54:47+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Eightfold AI": {
+  "at": "2026-12-10T11:54:56+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Evalueserve": {
+  "at": "2026-12-10T11:54:45+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Fidelity International": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://fil.wd3.myworkdayjobs.com/en-US/001"
+ },
+ "Flipkart": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Freshworks": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "smartrecruiters",
+  "how": "found on careers page",
+  "slug": "Freshworks"
+ },
+ "Gen Digital (NortonLifeLock)": {
+  "at": "2026-12-10T11:54:56+00:00",
+  "ats": "ashby",
+  "how": "guessed, verify it is the right company",
+  "slug": "gen-digital"
+ },
+ "GitHub": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Goldman Sachs": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Google": {
+  "at": "2026-12-10T11:54:48+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Google DeepMind": {
+  "at": "2026-12-10T11:54:50+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "GreyOrange": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Groww": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "greenhouse",
+  "how": "found on careers page",
+  "slug": "groww"
+ },
+ "HCLTech": {
+  "at": "2026-12-10T11:55:07+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "HDFC Bank": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "HP": {
+  "at": "2026-12-10T11:54:56+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "HPE (Juniper)": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "HSBC": {
+  "at": "2026-12-10T11:54:40+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "IBM": {
+  "at": "2026-12-10T11:54:54+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "ICICI Bank": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "INDmoney": {
+  "at": "2026-12-10T11:54:37+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "InMobi": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "greenhouse",
+  "how": "guessed, verify it is the right company",
+  "slug": "inmobi"
+ },
+ "Info Edge (Naukri)": {
+  "at": "2026-12-10T11:54:59+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Infosys": {
+  "at": "2026-12-10T11:55:07+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Intuit": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "JPMorgan Chase": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Jar": {
+  "at": "2026-12-10T11:54:38+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Jefferies": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Junglee Games": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Juspay": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "KPMG India": {
+  "at": "2026-12-10T11:54:47+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Kotak Mahindra Bank": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "KreditBee": {
+  "at": "2026-12-10T11:54:38+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Kroll": {
+  "at": "2026-12-10T11:54:45+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Lendingkart": {
+  "at": "2026-12-10T11:54:38+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Lenskart": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "LinkedIn": {
+  "at": "2026-12-10T11:54:50+00:00",
+  "ats": "lever",
+  "how": "guessed, verify it is the right company",
+  "slug": "linkedin"
+ },
+ "Livspace": {
+  "at": "2026-12-10T11:55:04+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "M2P Fintech": {
+  "at": "2026-12-10T11:54:38+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "MCX": {
+  "at": "2026-12-10T11:54:44+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "MSCI": {
+  "at": "2026-12-10T11:54:44+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Macquarie Group": {
+  "at": "2026-12-10T11:54:41+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "MakeMyTrip (incl. Goibibo)": {
+  "at": "2026-12-10T11:55:02+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Mastercard": {
+  "at": "2026-12-10T11:54:43+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers"
+ },
+ "Media.net": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Meesho": {
+  "at": "2026-12-10T11:54:56+00:00",
+  "ats": "lever",
+  "how": "guessed, verify it is the right company",
+  "slug": "meesho"
+ },
+ "Meta": {
+  "at": "2026-12-10T11:54:49+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Microsoft": {
+  "at": "2026-12-10T11:54:48+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "MindTickle": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "lever",
+  "how": "guessed, verify it is the right company",
+  "slug": "mindtickle"
+ },
+ "MobiKwik": {
+  "at": "2026-12-10T11:54:37+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Morgan Stanley": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Morningstar": {
+  "at": "2026-12-10T11:54:44+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Mphasis": {
+  "at": "2026-12-10T11:55:06+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Myntra": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "NSDL": {
+  "at": "2026-12-10T11:54:44+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "NSE": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Navi": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "NetApp": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Netflix": {
+  "at": "2026-12-10T11:54:49+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "NoBroker": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Nomura": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Northern Trust": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Nvidia": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Nykaa": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Ola": {
+  "at": "2026-12-10T11:55:02+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Palo Alto Networks": {
+  "at": "2026-12-10T11:54:50+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers"
+ },
+ "PayPal": {
+  "at": "2026-12-10T11:54:43+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "PayU": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Paytm": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "lever",
+  "how": "found on careers page",
+  "slug": "paytm"
+ },
+ "Perfios": {
+  "at": "2026-12-10T11:54:37+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "PhonePe": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Pine Labs": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Policybazaar (PB Fintech)": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Postman": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "workday",
+  "how": "found on careers page",
+  "slug": "https://postman.wd108.myworkdayjobs.com/careers"
+ },
+ "Practo": {
+  "at": "2026-12-10T11:55:03+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Publicis Sapient": {
+  "at": "2026-12-10T11:54:59+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "PwC India": {
+  "at": "2026-12-10T11:54:47+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Qualcomm": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Razorpay": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "greenhouse",
+  "how": "found on careers page",
+  "slug": "razorpaysoftwareprivatelimited"
+ },
+ "Red Hat": {
+  "at": "2026-12-10T11:54:54+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://redhat.wd5.myworkdayjobs.com/jobs"
+ },
+ "Rippling": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "SAP": {
+  "at": "2026-12-10T11:54:54+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "SS&C Technologies": {
+  "at": "2026-12-10T11:54:45+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "ServiceNow": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "ShareChat": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Shopify": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Siemens EDA (Mentor)": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Slice": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "greenhouse",
+  "how": "guessed, verify it is the right company",
+  "slug": "slice"
+ },
+ "Snap": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Snapdeal": {
+  "at": "2026-12-10T11:55:04+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Snowflake": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "ashby",
+  "how": "guessed, verify it is the right company",
+  "slug": "snowflake"
+ },
+ "Societe Generale": {
+  "at": "2026-12-10T11:54:40+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Sprinklr": {
+  "at": "2026-12-10T11:54:57+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://sprinklr.wd1.myworkdayjobs.com/careers"
+ },
+ "Standard Chartered": {
+  "at": "2026-12-10T11:54:40+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "State Street": {
+  "at": "2026-12-10T11:54:42+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global"
+ },
+ "Swiggy": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Synopsys": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "TCS": {
+  "at": "2026-12-10T11:55:07+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Tata 1mg": {
+  "at": "2026-12-10T11:55:00+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Tech Mahindra": {
+  "at": "2026-12-10T11:55:08+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Tesla": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Texas Instruments": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Thoughtworks": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "ashby",
+  "how": "guessed, verify it is the right company",
+  "slug": "thoughtworks"
+ },
+ "Trilogy (CodeNation)": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Tripadvisor": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "greenhouse",
+  "how": "found on careers page",
+  "slug": "tripadvisor"
+ },
+ "UBS": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Uber": {
+  "at": "2026-12-10T11:54:50+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Udaan": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Unacademy": {
+  "at": "2026-12-10T11:55:04+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Upstox": {
+  "at": "2026-12-10T11:54:39+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Walmart Global Tech": {
+  "at": "2026-12-10T11:54:52+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Wells Fargo": {
+  "at": "2026-12-10T11:54:40+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Wipro": {
+  "at": "2026-12-10T11:55:07+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Workday": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://workday.wd5.myworkdayjobs.com/Workday"
+ },
+ "X (Twitter)": {
+  "at": "2026-12-10T11:54:51+00:00",
+  "ats": "greenhouse",
+  "how": "found on careers page",
+  "slug": "spacex"
+ },
+ "Yahoo": {
+  "at": "2026-12-10T11:54:56+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Yatra": {
+  "at": "2026-12-10T11:55:05+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Yellow.ai": {
+  "at": "2026-12-10T11:55:03+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Zendesk": {
+  "at": "2026-12-10T11:54:55+00:00",
+  "ats": "workday",
+  "failed": true,
+  "how": "found on careers page",
+  "slug": "https://zendesk.wd1.myworkdayjobs.com/zendesk"
+ },
+ "Zepto": {
+  "at": "2026-12-10T11:54:56+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Zerodha": {
+  "at": "2026-12-10T11:54:36+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Zeta": {
+  "at": "2026-12-10T11:54:35+00:00",
+  "ats": "lever",
+  "how": "guessed, verify it is the right company",
+  "slug": "zeta"
+ },
+ "Zoho": {
+  "at": "2026-12-10T11:55:02+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "Zomato (Eternal)": {
+  "at": "2026-12-10T11:54:58+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "eBay": {
+  "at": "2026-12-10T11:54:53+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "ixigo": {
+  "at": "2026-12-10T11:55:05+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "myKaarma": {
+  "at": "2026-12-10T11:55:04+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "smallcase": {
+  "at": "2026-12-10T11:54:37+00:00",
+  "ats": "page",
+  "failed": true,
+  "how": "scanning careers page links",
+  "slug": null
+ },
+ "upGrad": {
+  "at": "2026-12-10T11:55:04+00:00",
+  "ats": "page",
+  "how": "scanning careers page links",
+  "slug": null
+ }
+}
