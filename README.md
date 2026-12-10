@@ -1,33 +1,16 @@
 # 🎯 SDE & Backend Job Tracker
 
-Updated **10 Dec 2026, 06:15 PM IST** · 166/239 companies checked ·
-13 internships · 12 entry-level · 254 other
+Updated **11 Dec 2026, 12:21 AM IST** · 168/239 companies checked ·
+0 internships · 8 entry-level · 78 other · India only
 
 Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-company details: [STATUS.md](STATUS.md)
 
 ## Internships
-| Found | Company | Role | Location |
-|---|---|---|---|
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, Intern](https://stripe.com/jobs/search?gh_jid=8130807) | Bucharest |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Summer 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621763002?gh_jid=8621763002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Summer 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621757002?gh_jid=8621757002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Summer 2027 Graduate Engineer Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621753002?gh_jid=8621753002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Summer 2027 Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621740002?gh_jid=8621740002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Spring 2027 Silicon Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8636134002?gh_jid=8636134002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Spring 2027 Software Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621756002?gh_jid=8621756002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Spring 2027 Graduate Engineer Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8621749002?gh_jid=8621749002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | X (Twitter) | [Spring 2027 Engineering Internship/Co-op](https://boards.greenhouse.io/spacex/jobs/8616338002?gh_jid=8616338002) | Flexible - Any SpaceX Site |
-| 🆕 10 Dec 05:48 PM | Gen Digital (NortonLifeLock) | [Data Engineer, Intern - MoneyLion](https://jobs.ashbyhq.com/gen-digital/ec9dc7d0-9ed2-4421-ad61-158462f59e27) | MYS - Kuala Lumpur |
-| 🆕 10 Dec 05:48 PM | Databricks | [Software Engineering Intern (2027 Start) - Belgrade](https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002) | Belgrade, Serbia |
-| 🆕 10 Dec 05:48 PM | Synopsys | [Campus Intern - Technical-Engineering](https://careers.synopsys.com/job/pune/campus-intern-technical-engineering/44408/104422362400) | — |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Summer 2027 Intern - Software Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer_JR340771-1) | California - San Francisco; California - Palo Alto; New York - New York; Washington - Seattle; Massachusetts - Burlington; Washington - Bellevue; Georgia - Atlanta; Indiana - Indianapolis |
+_Nothing open right now._
 
 ## Entry-level and new grad
 | Found | Company | Role | Location |
 |---|---|---|---|
-| 🆕 10 Dec 05:48 PM | MongoDB | [Associate Technical Services Engineer (Tues-Sat Shift)](https://www.mongodb.com/careers/job/?gh_jid=8258710) | Milan |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130922) | Bucharest |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, New Grad - Frontend](https://stripe.com/jobs/search?gh_jid=8130927) | Barcelona |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Dev Engineer I, L4](https://www.amazon.jobs/en/jobs/10605737/software-dev-engineer-i-l4) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Quality Assurance Engineer I, Alexa Subscriptions and Monetization](https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i) | Bengaluru, Karnataka, IND |
@@ -35,59 +18,12 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Amazon | [Data Engineer I, ISS Central Science and Analytics](https://www.amazon.jobs/en/jobs/10620761/data-engineer-i-iss-central-science-and-analytics) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | ⭐ Zeta | [Technical Support Engineer I/II](https://jobs.lever.co/zeta/d7608271-a46f-4783-b5a9-05737398d320) | Hyderabad |
 | 🆕 10 Dec 05:24 PM | Stripe | [Software Engineer, New Grad](https://stripe.com/jobs/search?gh_jid=8130876) | Bangalore |
-| 🆕 10 Dec 05:24 PM | upGrad | [Executive Post Graduate Certificate in AI-Native Software Engineering - IIT Kharagpur](https://www.upgrad.com/executive-post-graduate-in-ai-native-software-engineering/) | — |
 | 🆕 10 Dec 05:24 PM | upGrad | [Executive Post Graduate Programme in Forward Deployed AI Engineering](https://www.upgrad.com/forward-deployed-ai-engineering-executive-pg-certificate-iiit-bangalore/) | — |
 
 <details><summary><b>Other matching roles</b> (no level in the title, so check the JD for years of experience)</summary>
 
 | Found | Company | Role | Location |
 |---|---|---|---|
-| 🆕 10 Dec 05:48 PM | Stripe | [Frontend Engineer, Payments & Risk](https://stripe.com/jobs/search?gh_jid=8289422) | N/A |
-| 🆕 10 Dec 05:48 PM | Thoughtworks | [Fullstack Developer Consultant](https://jobs.ashbyhq.com/thoughtworks/b598bc9d-3964-418b-aa4b-e0cf6e3affb2) | Ho Chi Minh City |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, Vulnerability Management](https://stripe.com/jobs/search?gh_jid=8384567) | na |
-| 🆕 10 Dec 05:48 PM | Stripe | [Frontend Engineer, Link](https://stripe.com/jobs/search?gh_jid=8353949) | N/A |
-| 🆕 10 Dec 05:48 PM | Stripe | [Backend Engineer, Internationalisation](https://stripe.com/jobs/search?gh_jid=8353516) | Barcelona |
-| 🆕 10 Dec 05:48 PM | Gen Digital (NortonLifeLock) | [Machine Learning Engineer - MoneyLion](https://jobs.ashbyhq.com/gen-digital/2f170362-7e3b-48a2-956e-1bac730a7d1d) | MYS - Kuala Lumpur |
-| 🆕 10 Dec 05:48 PM | Stripe | [Blockchain Security Engineer, Bridge](https://stripe.com/jobs/search?gh_jid=8336819) | Luxembourg |
-| 🆕 10 Dec 05:48 PM | Stripe | [Frontend Engineer, UI Platform](https://stripe.com/jobs/search?gh_jid=8226890) | Barcelona |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, Payments](https://stripe.com/jobs/search?gh_jid=8260982) | N/A |
-| 🆕 10 Dec 05:48 PM | Paytm | [Cloud & IT Operations Engineer](https://jobs.lever.co/paytm/b993c26f-a3e2-4ef8-8d7d-839f499ec38c) | Luxembourg |
-| 🆕 10 Dec 05:48 PM | Stripe | [Security Engineer, Bridge](https://stripe.com/jobs/search?gh_jid=8209307) | Luxembourg |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, Storage Integrations](https://stripe.com/jobs/search?gh_jid=8231178) | Bucharest |
-| 🆕 10 Dec 05:48 PM | Gen Digital (NortonLifeLock) | [Data Engineer - MoneyLion](https://jobs.ashbyhq.com/gen-digital/cf481e28-f073-4b13-93e3-c8222642ed29) | MYS - Kuala Lumpur |
-| 🆕 10 Dec 05:48 PM | Tripadvisor | [Back-end Software Engineer](https://job-boards.greenhouse.io/tripadvisor/jobs/8221338) | Reykjavik, Iceland |
-| 🆕 10 Dec 05:48 PM | Tripadvisor | [Front-end Software Engineer](https://job-boards.greenhouse.io/tripadvisor/jobs/8221493) | Reykjavik, Iceland |
-| 🆕 10 Dec 05:48 PM | Tripadvisor | [Jr Software Engineer](https://job-boards.greenhouse.io/tripadvisor/jobs/8221273) | Reykjavik, Iceland |
-| 🆕 10 Dec 05:48 PM | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214618) | N/A |
-| 🆕 10 Dec 05:48 PM | Stripe | [Full Stack Engineer, Enterprise Engineering](https://stripe.com/jobs/search?gh_jid=8214616) | N/A |
-| 🆕 10 Dec 05:48 PM | Asana | [Software Engineer, Development Infrastructure](https://www.asana.com/jobs/apply/8140029?gh_jid=8140029) | Reykjavík |
-| 🆕 10 Dec 05:48 PM | Stripe | [Full Stack Engineer, Enterprise & Ecosystem](https://stripe.com/jobs/search?gh_jid=8118929) | N/A |
-| 🆕 10 Dec 05:48 PM | Asana | [Backend Software Engineer](https://www.asana.com/jobs/apply/7964297?gh_jid=7964297) | Reykjavík |
-| 🆕 10 Dec 05:48 PM | Stripe | [Backend Engineer, Payments Experiences](https://stripe.com/jobs/search?gh_jid=7895287) | Sao Paulo |
-| 🆕 10 Dec 05:48 PM | Stripe | [Full Stack Engineer, Web Presence and Platform](https://stripe.com/jobs/search?gh_jid=7436086) | N/A |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, Secrets Infrastructure](https://stripe.com/jobs/search?gh_jid=7396679) | na |
-| 🆕 10 Dec 05:48 PM | Stripe | [Software Engineer, Data Orchestration](https://stripe.com/jobs/search?gh_jid=7230670) | N/A |
-| 🆕 10 Dec 05:48 PM | Databricks | [Applied AI Engineer](https://databricks.com/company/careers/open-positions/job?gh_jid=8091041002) | Belgrade, Serbia |
-| 🆕 10 Dec 05:48 PM | Databricks | [Software Engineer - Distributed Data Systems](https://databricks.com/company/careers/open-positions/job?gh_jid=8012691002) | Belgrade, Serbia |
-| 🆕 10 Dec 05:48 PM | Databricks | [Software Engineer - Database Engine Internals](https://databricks.com/company/careers/open-positions/job?gh_jid=8012658002) | Belgrade, Serbia |
-| 🆕 10 Dec 05:48 PM | Databricks | [Software Engineer - Backend](https://databricks.com/company/careers/open-positions/job?gh_jid=8012650002) | Belgrade, Serbia |
-| 🆕 10 Dec 05:48 PM | Stripe | [Full Stack Engineer, Developer & End User Experience Platform](https://stripe.com/jobs/search?gh_jid=6567104) | N/A |
-| 🆕 10 Dec 05:48 PM | Palantir | [Forward Deployed Software Engineer](https://jobs.lever.co/palantir/98b81271-9e15-40b7-8dce-0c62f24702f9) | Vilnius, Lithuania |
-| 🆕 10 Dec 05:48 PM | SBI Life Insurance | [Mr. Abhijit Gulanikar President – Operations & Information Technology](https://www.sbilife.co.in/about/leadership-team/mr-abhijit-gulanikar) | — |
-| 🆕 10 Dec 05:48 PM | upGrad | [MBA In Information Technology](https://www.upgrad.com/mba-course/mba-in-information-technology/) | — |
-| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Contribute Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/InitialExistingUser.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
-| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Portfolio Track Bring your assets and liabilities under one platform](https://www.adityabirlacapital.com/abcd/portfolio-tracker) | — |
-| 🆕 10 Dec 05:48 PM | HP | [Data & Information Technology](https://apply.hp.com/careers?start=0&pid=23539539&sort_by=timestamp&filter_job_category=data+%26+information+technology) | — |
-| 🆕 10 Dec 05:48 PM | Intuit | [Information Technology](https://jobs.intuit.com/category/information-technology-jobs/27595/68347/1) | — |
-| 🆕 10 Dec 05:48 PM | Tata Capital | [Real Estate Developer Finance](https://www.tatacapital.com/corporate/construction-finance.html) | — |
-| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Our Digital Lending Platform Partners](https://www.adityabirlacapital.com/loans/our-digital-lending-platform-partners) | — |
-| 🆕 10 Dec 05:48 PM | RBL Bank | [Agriculture Infrastructure Fund](https://www.rbl.bank.in:443/business-banking/government-sponsored-scheme/agriculture-infrastructure-fund) | — |
-| 🆕 10 Dec 05:48 PM | Nexdigm | [Infrastructure Set-Up](https://www.nexdigm.com/strategic-initiatives/infrastructure-set-up/) | — |
-| 🆕 10 Dec 05:48 PM | LIC | [Information Technology and LIC](https://licindia.in/web/guest/information-technology-and-lic) | — |
-| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Registration Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/NationalPensionSystem.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
-| 🆕 10 Dec 05:48 PM | Synopsys | [Salesforce Developer](https://careers.synopsys.com/job/bengaluru/salesforce-developer/44408/103243255312) | — |
-| 🆕 10 Dec 05:48 PM | Salesforce | [Forward Deployed Engineer](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Austria---Vienna/Forward-Deployed-Engineer_JR369314) | Austria - Vienna |
-| 🆕 10 Dec 05:48 PM | Salesforce | [Forward Deployed Engineer - Norway](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Norway---Oslo/Forward-Deployed-Engineer---Norway_JR364074) | Norway - Oslo |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10561005/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10561007/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, WW Services Tech](https://www.amazon.jobs/en/jobs/10557470/software-development-engineer-ww-services-tech) | Hyderabad, Telangana, IND |
@@ -108,7 +44,6 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Amazon | [Data Center Engineering Operations Engineer, DCEO, BOM](https://www.amazon.jobs/en/jobs/10613733/data-center-engineering-operations-engineer-dceo-bom) | Mumbai, Maharashtra, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10613775/software-development-engineer) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Finance Technology, FinTech TAX](https://www.amazon.jobs/en/jobs/10612911/software-development-engineer-finance-technology-fintech-tax) | Bengaluru, Karnataka, IND |
-| 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer](https://www.amazon.jobs/en/jobs/10610616/software-development-engineer) | Hyderabad, Telangana, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, ASA](https://www.amazon.jobs/en/jobs/10606051/software-development-engineer-asa) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607570/software-development-engineer-last-mile-platform-services-sde) | Bengaluru, Karnataka, IND |
 | 🆕 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Last Mile Platform Services, SDE](https://www.amazon.jobs/en/jobs/10607822/software-development-engineer-last-mile-platform-services-sde) | Gurugram, Haryana, IND |
@@ -149,19 +84,46 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Databricks | [Software Engineer (Infrastructure)](https://databricks.com/company/careers/open-positions/job?gh_jid=8829029002) | Bengaluru, India |
 | 🆕 10 Dec 05:24 PM | MongoDB | [Technical Services Engineer (Weekend working)](https://www.mongodb.com/careers/job/?gh_jid=8205430) | Bengaluru |
 | 🆕 10 Dec 05:24 PM | MongoDB | [Cloud Operations Engineer](https://www.mongodb.com/careers/job/?gh_jid=8184637) | Bengaluru |
-| 🆕 10 Dec 05:24 PM | Stripe | [Integration Engineer (Metronome)](https://stripe.com/jobs/search?gh_jid=8175647) | Remote |
 | 🆕 10 Dec 05:24 PM | Stripe | [Software Engineer, Stripe Data Pipeline](https://stripe.com/jobs/search?gh_jid=8209970) | Bangalore |
 | 🆕 10 Dec 05:24 PM | MongoDB | [Forward Deployed Engineer, Industry Solutions](https://www.mongodb.com/careers/job/?gh_jid=8153125) | Gurugram |
 | 🆕 10 Dec 05:24 PM | MindTickle | [AI Product Engineer](https://jobs.lever.co/mindtickle/864ac315-d7c5-4cd5-ab44-0e33d08f48f1) | Pune, Maharashtra |
 | 🆕 10 Dec 05:24 PM | MindTickle | [Security and Automation Engineer](https://jobs.lever.co/mindtickle/d62b36db-b088-48c7-a606-4ed458e30208) | Pune, Maharashtra |
-| 🆕 10 Dec 05:24 PM | Stripe | [Integration Engineer, Metronome](https://stripe.com/jobs/search?gh_jid=8080454) | Remote |
 | 🆕 10 Dec 05:24 PM | MindTickle | [SME Engineer IT](https://jobs.lever.co/mindtickle/3ce036e8-d4f9-4086-bec4-186676ea109e) | Pune, Maharashtra |
 | 🆕 10 Dec 05:24 PM | MongoDB | [Technical Services Engineer](https://www.mongodb.com/careers/job/?gh_jid=8007613) | Bengaluru |
-| 🆕 10 Dec 05:24 PM | Databricks | [Forward Deployed Engineer (FDE) - Communications, Media, Entertainment & Games](https://databricks.com/company/careers/open-positions/job?gh_jid=8461163002) | Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Indiana; Los Angeles, California; New York City, New York; San Francisco, California; Seattle, Washington; Washington, D.C. |
 | 🆕 10 Dec 05:24 PM | LinkedIn | [Cloud Support Engineer - Raghav](https://jobs.lever.co/linkedin/b6404bd8-ae9c-4902-b3bb-4c317463411e) | Bangalore |
 | 🆕 10 Dec 05:24 PM | Stripe | [Software Engineer, Core Technology](https://stripe.com/jobs/search?gh_jid=7618977) | Bangalore |
 | 🆕 10 Dec 05:24 PM | LinkedIn | [QA Engineer](https://jobs.lever.co/linkedin/1fe1f765-099e-448d-90a2-7ebe692c185a) | Bangalore |
 | 🆕 10 Dec 05:24 PM | Stripe | [Software Engineer, Financial Business Insights](https://stripe.com/jobs/search?gh_jid=7543868) | Bengaluru, India |
+| 🆕 10 Dec 05:24 PM | Postman | [Customer Success Engineer](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Customer-Success-Engineer_JR1000152-1) | Bangalore, India |
+| 🆕 10 Dec 05:24 PM | Postman | [Software Engineer (Backend), Automation Testing](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Software-Engineer--Backend---Automation-Testing_JR1000061) | Bangalore, India |
+| 🆕 10 Dec 05:24 PM | Postman | [Software Engineer](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Software-Engineer_JR1000159) | Bangalore, India |
+| 🆕 10 Dec 05:24 PM | Postman | [Software Engineer](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Hyderabad-India/Software-Engineer_JR1000067) | Hyderabad, India |
+| 🆕 10 Dec 05:24 PM | Salesforce | [Assurance Engineering Platform Developer LMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Assurance-Engineering-Platform-Developer-SMTS---LMTS_JR366292) | India - Hyderabad; India - Bangalore |
+| 🆕 10 Dec 05:24 PM | Salesforce | [Data Engineering LMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686) | India - Hyderabad |
+| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1) | India - Hyderabad; India - Bangalore |
+| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering SMTS (Mulesoft)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-SMTS--Mulesoft-_JR369322-1) | India - Hyderabad |
+
+</details>
+
+<details><summary><b>Location not listed</b> (146, could be India or abroad, open the link to check)</summary>
+
+| Found | Company | Role | Location |
+|---|---|---|---|
+| 🆕 11 Dec 12:12 AM | PayU | [Developer Portal](https://developers.payu.com/europe/) | — |
+| 🆕 11 Dec 12:12 AM | Synopsys | [Front-End Software Engineering Intern (JavaScript/TypeScript)](https://careers.synopsys.com/job/yerevan/front-end-software-engineering-intern-javascript-typescript/44408/104431952592) | — |
+| 🆕 11 Dec 12:12 AM | Adidas | [Engineering](https://careers.adidas-group.com/teams/makers/engineering?locale=en) | — |
+| 🆕 10 Dec 05:48 PM | SBI Life Insurance | [Mr. Abhijit Gulanikar President – Operations & Information Technology](https://www.sbilife.co.in/about/leadership-team/mr-abhijit-gulanikar) | — |
+| 🆕 10 Dec 05:48 PM | upGrad | [MBA In Information Technology](https://www.upgrad.com/mba-course/mba-in-information-technology/) | — |
+| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Contribute Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/InitialExistingUser.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
+| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Portfolio Track Bring your assets and liabilities under one platform](https://www.adityabirlacapital.com/abcd/portfolio-tracker) | — |
+| 🆕 10 Dec 05:48 PM | HP | [Data & Information Technology](https://apply.hp.com/careers?start=0&pid=23539539&sort_by=timestamp&filter_job_category=data+%26+information+technology) | — |
+| 🆕 10 Dec 05:48 PM | Intuit | [Information Technology](https://jobs.intuit.com/category/information-technology-jobs/27595/68347/1) | — |
+| 🆕 10 Dec 05:48 PM | Tata Capital | [Real Estate Developer Finance](https://www.tatacapital.com/corporate/construction-finance.html) | — |
+| 🆕 10 Dec 05:48 PM | Aditya Birla Capital | [Our Digital Lending Platform Partners](https://www.adityabirlacapital.com/loans/our-digital-lending-platform-partners) | — |
+| 🆕 10 Dec 05:48 PM | RBL Bank | [Agriculture Infrastructure Fund](https://www.rbl.bank.in:443/business-banking/government-sponsored-scheme/agriculture-infrastructure-fund) | — |
+| 🆕 10 Dec 05:48 PM | Nexdigm | [Infrastructure Set-Up](https://www.nexdigm.com/strategic-initiatives/infrastructure-set-up/) | — |
+| 🆕 10 Dec 05:48 PM | LIC | [Information Technology and LIC](https://licindia.in/web/guest/information-technology-and-lic) | — |
+| 🆕 10 Dec 05:48 PM | Bank of Baroda | [Registration Through CRA (Protean EGov Technologies Limited "formally NSDL e-Governance Infrastructure Limited") Portal](https://mynps.nsdl.com/myNPS/NationalPensionSystem.html?appType=main&authId=c3JnelhON0sxeHNUM1BDNXJrN29LZz09) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Machine Learning Engineer - Core Machine Learning](https://www.atlassian.com/company/careers/details/31201) | — |
 | 🆕 10 Dec 05:24 PM | CleverTap | [Developer Documentation](https://developer.clevertap.com/docs) | — |
 | 🆕 10 Dec 05:24 PM | GreyOrange | [Fulfillment Orchestration Platform](https://www.greyorange.com/greymatter/by-technology/fulfillment-orchestration-platform/) | — |
@@ -177,7 +139,9 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Intuit | [Software Engineering](https://www.intuit.com/careers/teams/software-engineering/) | — |
 | 🆕 10 Dec 05:24 PM | HSBC | [Group Infrastructure](https://www.hsbc.com/careers/our-business-areas-and-teams/group-infrastructure) | — |
 | 🆕 10 Dec 05:24 PM | Nvidia | [Jetson Leading platform for autonomous machines and embedded applications](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Security Engineer Intern, 2027 Summer U.S.](https://www.atlassian.com/company/careers/details/26267) | — |
 | 🆕 10 Dec 05:24 PM | Adobe | [Genuine software](https://www.adobe.com/genuine.html) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Data Engineer Intern, 2027 Summer U.S.](https://www.atlassian.com/company/careers/details/26272) | — |
 | 🆕 10 Dec 05:24 PM | Nvidia | [Vera Rubin Platform Infrastructure for scalable AI reasoning](https://www.nvidia.com/en-us/data-center/technologies/rubin/) | — |
 | 🆕 10 Dec 05:24 PM | Rippling | [The Engineering Leadership Podcast](https://open.spotify.com/episode/48pP8RPP8CtC9qrMiLjyuo?si=d8b700f44a8140d5) | — |
 | 🆕 10 Dec 05:24 PM | Deloitte India | [Infrastructure & Real Estate](https://www.deloitte.com/in/en/services/consulting/services/infrastructure-real-estate.html?icid=top_infrastructure-real-estate) | — |
@@ -196,14 +160,17 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Rippling | [Rippling: The Rebundling of Enterprise Software Read story](https://medium.com/sequoia-capital/rippling-the-rebundling-of-enterprise-software-89b9250e8258) | — |
 | 🆕 10 Dec 05:24 PM | Nvidia | [AI Grid Scale AI-native services efficiently across connected, distributed AI infrastructure](https://www.nvidia.com/en-us/industries/telecommunications/ai-grid/) | — |
 | 🆕 10 Dec 05:24 PM | CleverTap | [Promos & Loyalty Rewards Complete Rewards Management Platform](https://clevertap.com/promos-loyalty-points-rewards-platform/) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Software Engineer Intern, 2027 Canada](https://www.atlassian.com/company/careers/details/26275) | — |
 | 🆕 10 Dec 05:24 PM | Pine Labs | [Fintech Infrastructure](https://www.pinelabs.com/fintech-infrastructure/) | — |
 | 🆕 10 Dec 05:24 PM | HP | [Software](https://apply.hp.com/careers?start=0&pid=25921606&sort_by=timestamp&filter_job_category=software) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Data Engineer, 2027 Graduate U.S](https://www.atlassian.com/company/careers/details/25998) | — |
 | 🆕 10 Dec 05:24 PM | Apple | [Security Operations (SecOps) Engineer](https://jobs.apple.com/en-in/details/200696589-0321/security-operations-secops-engineer?team=SFTWR) | — |
 | 🆕 10 Dec 05:24 PM | CleverTap | [Drip Email Platform](https://clevertap.com/omnichannel-engagement/drip-email-platform/) | — |
 | 🆕 10 Dec 05:24 PM | Deloitte India | [Engineering as a Service/Operate](https://www.deloitte.com/in/en/what-we-do/capabilities/modern-operate.html?icid=top_modern-operate) | — |
 | 🆕 10 Dec 05:24 PM | Intuit | [AI-powered experiences take ‌center stage at Intuit’s Global Engineering Days](https://jobs.intuit.com/blog-innovative-thinking-ai-powered-experiences-at-global-engineering-days) | — |
 | 🆕 10 Dec 05:24 PM | Nvidia | [RTX PRO Server Universal data center platform for enterprise AI and industrial AI](https://www.nvidia.com/en-us/data-center/products/rtx-pro-server/) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Platform Our deeply integrated, reliable & secure platform](https://www.atlassian.com/platform) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Software Engineer, 2027 Graduate Canada](https://www.atlassian.com/company/careers/details/26070) | — |
 | 🆕 10 Dec 05:24 PM | ⭐ Juspay | [Banks Modern payments infrastructure for enterprise-ready payment acceptance](https://juspay.io/banks) | — |
 | 🆕 10 Dec 05:24 PM | Rippling | [I'm an engineer](https://www.rippling.com/engineering) | — |
 | 🆕 10 Dec 05:24 PM | Macquarie Group | [Infrastructure](https://www.macquarie.com/us/en/insights/infrastructure.html) | — |
@@ -218,16 +185,21 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | GitHub | [DevOps](https://resources.github.com/devops/) | — |
 | 🆕 10 Dec 05:24 PM | Nvidia | [AI Factory Full-stack infrastructure for scalable AI workloads](https://www.nvidia.com/en-us/solutions/ai-factories/) | — |
 | 🆕 10 Dec 05:24 PM | Apple | [Machine Learning Engineer – Apple Ads](https://jobs.apple.com/en-in/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Solutions Engineer, SMB EMEA (Spanish Speaker)](https://www.atlassian.com/company/careers/details/27483) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Machine Learning Engineer, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/25999) | — |
 | 🆕 10 Dec 05:24 PM | Deloitte India | [Infrastructure, Transport & Regional Government](https://www.deloitte.com/in/en/Industries/infrastructure/about.html?icid=top_about) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Solutions Engineer, Mid-Market (Central)](https://www.atlassian.com/company/careers/details/28446) | — |
 | 🆕 10 Dec 05:24 PM | Apple | [Machine Learning Engineer - Finance Data and Technology (FDT)](https://jobs.apple.com/en-in/details/200698104-0321/machine-learning-engineer-finance-data-and-technology-fdt?team=CORSV) | — |
 | 🆕 10 Dec 05:24 PM | Shopify | [Machine Learning Engineer - Ads Remote - Americas](https://www.shopify.com/careers/machine-learning-engineer-ads_4d2e09db-2f4b-4217-974d-7dcfffd26af6) | — |
 | 🆕 10 Dec 05:24 PM | Angel One | [Data Science Navigating ML Engineering in a New Age: Lessons from Kaushik Sivashankar](https://www.linkedin.com/pulse/navigating-ml-engineering-new-age-lessons-from-kaushik-sivashankar-lraic/) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [EMEA Field CTO, DX — Engineering Executive Advisor](https://www.atlassian.com/company/careers/details/24899) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Full Stack Software Engineer (Multiple Positions)](https://www.atlassian.com/company/careers/details/31101) | — |
 | 🆕 10 Dec 05:24 PM | Apple | [Software Engineer - Finance Data and Technology (FDT)](https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV) | — |
 | 🆕 10 Dec 05:24 PM | ⭐ PhonePe | [Engineering](https://www.phonepe.com/careers/job-openings/?department=engineering) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Software Engineer, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/25813) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Infrastructure Engineer, DX](https://www.atlassian.com/company/careers/details/27536) | — |
 | 🆕 10 Dec 05:24 PM | Deloitte India | [Infrastructure, Transport & Regional Government](https://www.deloitte.com/in/en/Industries/infrastructure.html?icid=top_infrastructure) | — |
+| 🆕 10 Dec 05:24 PM | upGrad | [Executive Post Graduate Certificate in AI-Native Software Engineering - IIT Kharagpur](https://www.upgrad.com/executive-post-graduate-in-ai-native-software-engineering/) | — |
 | 🆕 10 Dec 05:24 PM | Perfios | [Intelligent Document Processing Platform](https://perfios.ai/product/intelligent-document-processor/) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Solutions Engineer, Enterprise - Emerging Markets](https://www.atlassian.com/company/careers/details/25234) | — |
 | 🆕 10 Dec 05:24 PM | ⭐ Deutsche Bank | [Infrastructure](https://careers.db.com/explore-the-bank/business-overview/infrastructure) | — |
@@ -278,24 +250,11 @@ Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-co
 | 🆕 10 Dec 05:24 PM | Shopify | [Engineering deep dive The generative recommender behind Shopify’s commerce engine](https://shopify.engineering/generative-recommendations) | — |
 | 🆕 10 Dec 05:24 PM | ServiceNow | [AI, Engineering, & Product](https://careers.servicenow.com/teams/ai-engineering-product/) | — |
 | 🆕 10 Dec 05:24 PM | HP | [Engineering](https://apply.hp.com/careers?start=0&pid=37796264&sort_by=timestamp&filter_job_category=engineering) | — |
+| 🆕 10 Dec 05:24 PM | Atlassian | [Security Engineer, 2027 Graduate U.S.](https://www.atlassian.com/company/careers/details/25997) | — |
 | 🆕 10 Dec 05:24 PM | Intuit | [Beyond the Code: Your Career Path as a Software Engineer or Developer at Intuit](https://jobs.intuit.com/blog-innovative-thinking-software-engineer-vs-software-developer) | — |
 | 🆕 10 Dec 05:24 PM | Nvidia | [Infrastructure Essential data center tools for safe autonomous vehicle development](https://www.nvidia.com/en-us/solutions/autonomous-vehicles/ai-training/) | — |
 | 🆕 10 Dec 05:24 PM | Atlassian | [Resilience Enterprise-grade & highly performant infrastructure](https://www.atlassian.com/trust/resilience) | — |
 | 🆕 10 Dec 05:24 PM | ⭐ BlackRock | [How BlackRock's Tech Pathways Helped This Software Engineer Thrive Read more](https://careers.blackrock.com/blog-how-blackrocks-tech-pathways-helped-this-software-engineer-thrive) | — |
-| 🆕 10 Dec 05:24 PM | Postman | [Customer Success Engineer](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Customer-Success-Engineer_JR1000152-1) | Bangalore, India |
-| 🆕 10 Dec 05:24 PM | Postman | [Software Engineer (Backend), Automation Testing](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Software-Engineer--Backend---Automation-Testing_JR1000061) | Bangalore, India |
-| 🆕 10 Dec 05:24 PM | Postman | [Software Engineer](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Bangalore-India/Software-Engineer_JR1000159) | Bangalore, India |
-| 🆕 10 Dec 05:24 PM | Postman | [Software Engineer](https://postman.wd108.myworkdayjobs.com/en-US/careers/job/Hyderabad-India/Software-Engineer_JR1000067) | Hyderabad, India |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineer: Customer Centric Engineering](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineer--Customer-Centric-Engineering_JR368681) | California - San Francisco; California - Palo Alto; Washington - Seattle; Indiana - Indianapolis |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering AMTS (College Grad)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Software-Engineering-AMTS--College-Grad-_JR368047-1) | California - San Francisco; California - Palo Alto; New York - New York; Washington - Seattle; Washington - Bellevue; Texas - Dallas; Indiana - Indianapolis |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering LMTS - Backend Distributed Systems](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-LMTS_JR338174) | India - Bangalore; India - Hyderabad |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Assurance Engineering Platform Developer LMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Assurance-Engineering-Platform-Developer-SMTS---LMTS_JR366292) | India - Hyderabad; India - Bangalore |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Data Engineering LMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Data-Engineering-SMTS-LMTS--Revenue-Analytics_JR364686) | India - Hyderabad |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering, SMTS/MTS (Backend + Kubernetes/Docker/Helm)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-MTS_JR338172-1) | India - Hyderabad; India - Bangalore |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering SMTS (Mulesoft)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-SMTS--Mulesoft-_JR369322-1) | India - Hyderabad |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR363437) | Indiana - Indianapolis; Texas - Dallas |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Software Engineering SMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Indiana---Indianapolis/Software-Engineering-SMTS_JR365279) | Indiana - Indianapolis; Texas - Dallas |
-| 🆕 10 Dec 05:24 PM | Salesforce | [Systems Engineer / Level 6 or Level 7, Workday](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/Texas---Dallas/Systems-Engineer--lLevel-6---7-_JR366389) | Texas - Dallas; Indiana - Indianapolis |
 
 </details>
 
