@@ -28,7 +28,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
                     "Chrome/131.0.0.0 Safari/537.36",
       "Accept": "text/html,application/xhtml+xml,application/json;q=0.9,*/*;q=0.8",
       "Accept-Language": "en-US,en;q=0.9"}
-WD_SLOTS = threading.Semaphore(2)  # Workday rate-limits hard, so at most 2 requests at a time
+WD_SLOTS = threading.Semaphore(1)  # Workday rate-limits hard (429), so one request at a time across all tenants
 TIMEOUT = 25
 REDETECT_DAYS = 7
 
@@ -57,11 +57,14 @@ FOREIGN = re.compile(r"united states|\busa\b|north america|latin america|south a
                      r"indonesia|thailand|mexico|brazil|argentina|colombia|chile|costa rica|uae|dubai|saudi|south africa|"
                      r"egypt|new york|\bnyc\b|san francisco|bay area|silicon valley|seattle|austin|boston|chicago|toronto|vancouver|"
                      r"mountain view|sunnyvale|palo alto|menlo park|san jose|redmond|los angeles|denver|atlanta|"
-                     r"washington|new jersey|california|texas", re.I)
+                     r"washington|new jersey|california|texas|armenia|yerevan|hungary|budapest|turkey|istanbul|pakistan|bangladesh", re.I)
 US = re.compile(r"\bU\.S\.?|\bUS\b|\bUSA\b|,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|"
                 r"MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC)\b")
 PAGE_NOISE = re.compile(r"\b(view|see|all|explore|browse|search|join|learn|teams?|life at|culture|blog|benefits)\b", re.I)
-WORKDAY_TERMS = ["intern", "software engineer", "developer", "graduate"]
+WORKDAY_TERMS = ["intern", "software engineer"]  # fewer searches = fewer 429s
+# A real job posting link (used by the page scan so blog posts and marketing pages are skipped).
+JOBLINK = re.compile(r"/(?:job|jobs|position|positions|opening|openings|requisition|vacancy|vacancies)/|"
+                     r"[?&](?:jobid|job_id|gh_jid|lever-|id)=|/\d{5,}", re.I)
 
 
 # ---------------- helpers ----------------
@@ -141,7 +144,7 @@ def wd_call(method, url, body=None):
     for attempt in range(5):
         with WD_SLOTS:
             r = requests.request(method, url, json=body, headers={**UA, "Accept": "application/json"}, timeout=TIMEOUT)
-            time.sleep(1)
+            time.sleep(3)
         if r.status_code != 429:
             r.raise_for_status()
             return r.json()
@@ -197,6 +200,8 @@ def page(url):
         text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", inner)).split())
         if 6 <= len(text) <= 120 and ROLE.search(text) and not PAGE_NOISE.search(text):
             u = urljoin(r.url, href)
+            if not JOBLINK.search(u) or (not INDIA.search(f"{text} {u}") and (FOREIGN.search(f"{text} {u}") or US.search(text))):
+                continue
             out[u] = job("pg:" + hashlib.sha1(u.encode()).hexdigest()[:16], text, "", u)
     return list(out.values())
 
@@ -223,7 +228,8 @@ def guesses(name):
 def detect(c):
     stamp = iso(now())
     try:
-        text = get(c["careers"]).text
+        r = get(c["careers"])
+        text = "\n".join([r.url, *(h.headers.get("Location", "") for h in r.history), r.text])
     except Exception:
         text = ""
     for ats, pat in SIGNS:
@@ -252,6 +258,8 @@ def run_company(c, detected):
         try:
             return c["name"], c["ats"], "pinned", fetch_for(c, c["ats"], c.get("slug")), None, None
         except Exception as e:
+            if "429" in str(e):
+                return c["name"], c["ats"], "pinned", None, f"rate-limited, will retry next run: {short(e)}", None
             errs.append(f"pinned {c['ats']}: {short(e)}")
     d = dict(detected.get(c["name"]) or {})
     if not d or d.get("failed") or age_days(d.get("at", "")) > REDETECT_DAYS:
@@ -278,12 +286,17 @@ def where(j):
         return "india"
     if loc in ("", "—", "-") or re.fullmatch(r"\d+\s+locations?", loc, re.I):
         # No location field: look for an Indian city in the title or link (e.g. Synopsys ".../job/pune/...").
-        return "india" if INDIA.search(f'{j.get("title", "")} {j.get("url", "")}') else "unknown"
+        text = f'{j.get("title", "")} {j.get("url", "")}'
+        if INDIA.search(text):
+            return "india"
+        if FOREIGN.search(text) or US.search(j.get("title", "")):
+            return None  # e.g. "Software Engineer Intern, 2027 Summer U.S."
+        return "india" if j.get("hq") == "india" else "unknown"  # Indian company, no location given
     return None  # another country, "Remote", "Any SpaceX Site", etc.
 
 
-def keep(j):
-    return title_ok(j["title"]) and where(j) is not None
+def keep(j, hq=None):
+    return title_ok(j["title"]) and where({**j, "hq": hq}) is not None
 
 
 def kind(title):
@@ -322,7 +335,7 @@ def render_readme(seen, n_ok, n_all):
     setup = (ROOT / "docs" / "SETUP.md").read_text() if (ROOT / "docs" / "SETUP.md").exists() else ""
     return f"""# 🎯 SDE & Backend Job Tracker
 
-Updated **{now().astimezone(IST).strftime('%d %b %Y, %I:%M %p')} IST** · {n_ok}/{n_all} companies checked ·
+Updated **{now().astimezone(IST).strftime('%d %b %Y, %I:%M %p')} IST** · {n_ok}/{n_all} companies actually read ·
 {count['intern']} internships · {count['entry']} entry-level · {count['other']} other · India only
 
 Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-company details: [STATUS.md](STATUS.md)
@@ -389,7 +402,7 @@ def main():
             continue
         hits = 0
         for j in jobs:
-            if not keep(j):
+            if not keep(j, meta[name].get("hq")):
                 continue
             hits += 1
             rec = seen.get(j["id"])
@@ -397,7 +410,7 @@ def main():
                 rec = seen[j["id"]] = {"company": name, "first_seen": ts}
                 new_keys.append(j["id"])
             rec.update(title=j["title"], loc=j["loc"], url=j["url"], posted=j["posted"], kind=kind(j["title"]),
-                       last_seen=ts, priority=bool(meta[name].get("priority")))
+                       last_seen=ts, priority=bool(meta[name].get("priority")), hq=meta[name].get("hq"))
             open_ids.add(j["id"])
         status.append((name, ats, how, len(jobs), hits, err))
 
@@ -406,7 +419,7 @@ def main():
         if not v["open"] and age_days(v.get("last_seen", ts)) > 60:
             del seen[k]
 
-    n_ok = sum(1 for s in status if s[3] != "—")
+    n_ok = sum(1 for s in status if s[3] != "—" and not (s[1] == "page" and s[3] == 0))
     (ROOT / "README.md").write_text(render_readme(seen, n_ok, len(companies)))
     (ROOT / "STATUS.md").write_text(render_status(status, meta))
     SEEN_F.write_text(json.dumps(seen, indent=1, sort_keys=True, ensure_ascii=False))

@@ -12,7 +12,7 @@
 - {name: Barclays, tier: Bank, priority: true, careers: "https://search.jobs.barclays/"}
 - {name: UBS, tier: Bank, priority: true, careers: "https://www.ubs.com/global/en/careers.html"}
 - {name: BlackRock, tier: Bank, priority: true, careers: "https://careers.blackrock.com/", ats: workday, slug: "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional"}
-- {name: PhonePe, tier: Fintech, hq: india, priority: true, careers: "https://www.phonepe.com/careers/", ats: greenhouse, slug: phonepe}
+- {name: PhonePe, tier: Fintech, hq: india, priority: true, careers: "https://www.phonepe.com/careers/"}
 - {name: Razorpay, tier: Fintech, hq: india, priority: true, careers: "https://razorpay.com/jobs/"}
 - {name: Juspay, tier: Fintech, hq: india, priority: true, careers: "https://juspay.io/careers"}
 - {name: Zeta, tier: Fintech, hq: india, priority: true, careers: "https://www.zeta.tech/in/careers/"}
@@ -56,7 +56,7 @@
 - {name: BNY, tier: Bank, careers: "https://www.bny.com/corporate/global/en/careers.html"}
 - {name: State Street, tier: Bank, careers: "https://careers.statestreet.com/", ats: workday, slug: "https://statestreet.wd1.myworkdayjobs.com/Global"}
 - {name: Fidelity International, tier: Bank, careers: "https://careers.fidelityinternational.com/"}
-- {name: Northern Trust, tier: Bank, careers: "https://careers.northerntrust.com/"}
+- {name: Northern Trust, tier: Bank, careers: "https://careers.northerntrust.com/", ats: workday, slug: "https://ntrs.wd1.myworkdayjobs.com/northerntrust"}
 - {name: Nomura, tier: Bank, careers: "https://www.nomura.com/careers/"}
 - {name: Jefferies, tier: Bank, careers: "https://www.jefferies.com/careers/"}
 - {name: Kotak Mahindra Bank, tier: Bank, hq: india, careers: "https://www.kotak.com/en/careers.html"}
@@ -95,7 +95,7 @@
 - {name: Netflix, tier: T1, careers: "https://jobs.netflix.com/"}
 - {name: Nvidia, tier: T1, careers: "https://www.nvidia.com/en-us/about-nvidia/careers/", ats: workday, slug: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"}
 - {name: Stripe, tier: T1, careers: "https://stripe.com/jobs/search", ats: greenhouse, slug: stripe}
-- {name: Google DeepMind, tier: T1, careers: "https://deepmind.google/about/careers/", ats: greenhouse, slug: deepmind}
+- {name: Google DeepMind, tier: T1, careers: "https://deepmind.google/about/careers/"}
 - {name: Palo Alto Networks, tier: T1, careers: "https://jobs.paloaltonetworks.com/"}
 - {name: Palantir, tier: T1, careers: "https://www.palantir.com/careers/", ats: lever, slug: palantir}
 - {name: Airbnb, tier: T1, careers: "https://careers.airbnb.com/", ats: greenhouse, slug: airbnb}
