@@ -1,7 +1,7 @@
 # 🎯 SDE & Backend Job Tracker
 
-Updated **12 Dec 2026, 05:10 AM IST** · 38/239 companies actually read ·
-0 internships · 12 entry-level · 94 other · India only
+Updated **12 Dec 2026, 08:29 PM IST** · 38/239 companies actually read ·
+0 internships · 12 entry-level · 97 other · India only
 
 Newest on top. 🆕 = found in the last 24 hours. ⭐ = priority company. Per-company details: [STATUS.md](STATUS.md)
 
@@ -11,11 +11,11 @@ _Nothing open right now._
 ## Entry-level and new grad
 | Found | Company | Role | Location |
 |---|---|---|---|
-| 🆕 11 Dec 09:35 AM | ⭐ BlackRock | [Associate - Analytics Engineer, Workplace Data & Insights](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Associate--Data-Engineer-Workplace-Data---Insights_R266668) | Gurugram, India |
-| 🆕 11 Dec 09:35 AM | ⭐ BlackRock | [Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Python-Developer--Securities-Lending---BlackRock-Global-Markets--Associate_R267053) | Gurugram, India |
-| 🆕 11 Dec 09:35 AM | ⭐ BlackRock | [AI/ML Engineer, Aladdin Data, Associate](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/AI-ML-Engineer--Aladdin-Data--Associate_R267161) | Mumbai, India; Gurugram, India |
-| 🆕 11 Dec 09:35 AM | ⭐ BlackRock | [Data Engineer, Aladdin Data, Associate](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Data-Engineer--Aladdin-Data--Associate_R267160) | Mumbai, India; Gurugram, India |
-| 🆕 11 Dec 09:35 AM | ⭐ BlackRock | [Software Engineer (Python,SQL,React) , Portfolio Management Group, Analyst](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722) | Mumbai, India |
+| 11 Dec 09:35 AM | ⭐ BlackRock | [Associate - Analytics Engineer, Workplace Data & Insights](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Associate--Data-Engineer-Workplace-Data---Insights_R266668) | Gurugram, India |
+| 11 Dec 09:35 AM | ⭐ BlackRock | [Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Gurugram-India/Python-Developer--Securities-Lending---BlackRock-Global-Markets--Associate_R267053) | Gurugram, India |
+| 11 Dec 09:35 AM | ⭐ BlackRock | [AI/ML Engineer, Aladdin Data, Associate](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/AI-ML-Engineer--Aladdin-Data--Associate_R267161) | Mumbai, India; Gurugram, India |
+| 11 Dec 09:35 AM | ⭐ BlackRock | [Data Engineer, Aladdin Data, Associate](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Data-Engineer--Aladdin-Data--Associate_R267160) | Mumbai, India; Gurugram, India |
+| 11 Dec 09:35 AM | ⭐ BlackRock | [Software Engineer (Python,SQL,React) , Portfolio Management Group, Analyst](https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Developer--UI-UX---Portfolio-Management-Group--Analyst_R264722) | Mumbai, India |
 | 10 Dec 05:24 PM | Amazon | [Software Dev Engineer I, L4](https://www.amazon.jobs/en/jobs/10605737/software-dev-engineer-i-l4) | Bengaluru, Karnataka, IND |
 | 10 Dec 05:24 PM | Amazon | [Quality Assurance Engineer I, Alexa Subscriptions and Monetization](https://www.amazon.jobs/en/jobs/10624591/quality-assurance-engineer-i-alexa-subscriptions-and-monetization) | Hyderabad, Telangana, IND |
 | 10 Dec 05:24 PM | Amazon | [Data Engineer I, Data Engineer I](https://www.amazon.jobs/en/jobs/10625261/data-engineer-i-data-engineer-i) | Bengaluru, Karnataka, IND |
@@ -28,29 +28,32 @@ _Nothing open right now._
 
 | Found | Company | Role | Location |
 |---|---|---|---|
-| 🆕 12 Dec 05:00 AM | Amazon | [Software Development Engineer in Test II, Amazon Prime Core Services](https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services) | Bengaluru, Karnataka, IND |
+| 🆕 12 Dec 08:18 PM | Salesforce | [Software Engineering AMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Hyderabad/Software-Engineering-AMTS_JR356580) | India - Hyderabad; India - Bangalore |
+| 🆕 12 Dec 08:18 PM | Salesforce | [Software Engineering AMTS](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/India---Bangalore/Software-Engineering-AMTS_JR307116) | India - Bangalore; India - Hyderabad |
+| 🆕 12 Dec 08:18 PM | Synopsys | [R&D Engineering (FPGA Synthesis Architect_](https://careers.synopsys.com/job/bengaluru/r-and-d-engineering-fpga-synthesis-architect/44408/104504987824) | — |
 | 🆕 12 Dec 05:00 AM | Amazon | [Software Development Engineer, RBS Tech](https://www.amazon.jobs/en/jobs/10590906/software-development-engineer-rbs-tech) | Bengaluru, Karnataka, IND |
+| 🆕 12 Dec 05:00 AM | Amazon | [Software Development Engineer in Test II, Amazon Prime Core Services](https://www.amazon.jobs/en/jobs/10626644/software-development-engineer-in-test-ii-amazon-prime-core-services) | Bengaluru, Karnataka, IND |
 | 🆕 12 Dec 05:00 AM | Databricks | [Forward Deployed Engineer (FDE)](https://databricks.com/company/careers/open-positions/job?gh_jid=8876613002) | Remote - India |
-| 🆕 11 Dec 11:23 AM | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) | Bengaluru, India |
-| 🆕 11 Dec 11:23 AM | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) | Mumbai, India |
-| 🆕 11 Dec 09:35 AM | Adobe | [Computer Scientist- I (Java)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Computer-Scientist--I--Java-_R173771) | Noida |
-| 🆕 11 Dec 09:35 AM | Adobe | [Computer Scientist-I (Python)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Computer-Scientist-I--Python-_R173660) | Noida |
-| 🆕 11 Dec 09:35 AM | Adobe | [Mgr, Software Development](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Mgr--Software-Development_R172270) | Noida |
-| 🆕 11 Dec 09:35 AM | Adobe | [Computer Scientist-I (Python)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173668) | Noida |
-| 🆕 11 Dec 09:35 AM | Citi | [Data Engineer - C10](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---C10_25840723) | Pune Maharashtra India |
-| 🆕 11 Dec 09:35 AM | Citi | [Data Engineer - C11](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---C11_25840727) | Pune Maharashtra India |
-| 🆕 11 Dec 09:35 AM | Citi | [Full Stack Angular UI Developer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Full-Stack-Angular-UI-Developer_261008533-1) | Pune Maharashtra India; 1/124, SHIVAJI GARDENS, MOONLI |
-| 🆕 11 Dec 09:35 AM | Citi | [Fullstack Developer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Fullstack-Developer_26996009) | Pune Maharashtra India |
-| 🆕 11 Dec 09:35 AM | Citi | [Fullstack Software Engineer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Fullstack-Software-Engineer_261005640) | Pune Maharashtra India; CHENNAI, TAMIL NADU  CHENNAI |
-| 🆕 11 Dec 09:35 AM | Citi | [Generative AI Software Engineer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Generative-AI-Software-Engineer_261001423) | Pune Maharashtra India |
-| 🆕 11 Dec 09:35 AM | Northern Trust | [Full Stack Software Developer, React + .NET](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Bangalore-India/Full-Stack-Software-Developer--React---NET_R164279) | Bangalore, India |
-| 🆕 11 Dec 09:35 AM | Northern Trust | [Data Engineer](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Data-Engineer_R162854) | Pune, India |
-| 🆕 11 Dec 09:35 AM | Northern Trust | [Java Integration & DevSecOps Engineer](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Java-Integration---DevSecOps-Engineer_R158438) | Pune, India |
-| 🆕 11 Dec 09:35 AM | Nvidia | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549) | India, Bengaluru; India, Pune |
-| 🆕 11 Dec 09:35 AM | Nvidia | [System Software Engineer - GPU Profiling](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625) | 2 Locations |
-| 🆕 11 Dec 09:35 AM | Sprinklr | [IT AI and Automation Engineer](https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/India---Haryana---Gurgaon/Senior-Helpdesk-Analyst_112834-JOB-1) | India - Haryana - Gurgaon |
-| 🆕 11 Dec 09:35 AM | Sprinklr | [Support Platform Administrator](https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/India---Haryana---Gurgaon/Support-Platform-Administrator_113324-JOB) | India - Haryana - Gurgaon; India - Karnataka - Bangalore |
-| 🆕 11 Dec 09:35 AM | State Street | [Cloud Platform Engineering - Azure Security, AVP](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Cloud-Platform-Engineering---Azure-Security--AVP_R-798939) | Hyderabad, India |
+| 11 Dec 11:23 AM | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878948002) | Bengaluru, India |
+| 11 Dec 11:23 AM | Databricks | [Evergreen - AI Engineer, AI FDE](https://databricks.com/company/careers/open-positions/job?gh_jid=8878949002) | Mumbai, India |
+| 11 Dec 09:35 AM | Adobe | [Computer Scientist- I (Java)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Computer-Scientist--I--Java-_R173771) | Noida |
+| 11 Dec 09:35 AM | Adobe | [Computer Scientist-I (Python)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Computer-Scientist-I--Python-_R173660) | Noida |
+| 11 Dec 09:35 AM | Adobe | [Mgr, Software Development](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Mgr--Software-Development_R172270) | Noida |
+| 11 Dec 09:35 AM | Adobe | [Computer Scientist-I (Python)](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Noida/Software-Development-Engineer-3_R173668) | Noida |
+| 11 Dec 09:35 AM | Citi | [Data Engineer - C10](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---C10_25840723) | Pune Maharashtra India |
+| 11 Dec 09:35 AM | Citi | [Data Engineer - C11](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---C11_25840727) | Pune Maharashtra India |
+| 11 Dec 09:35 AM | Citi | [Full Stack Angular UI Developer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Full-Stack-Angular-UI-Developer_261008533-1) | Pune Maharashtra India; 1/124, SHIVAJI GARDENS, MOONLI |
+| 11 Dec 09:35 AM | Citi | [Fullstack Developer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Fullstack-Developer_26996009) | Pune Maharashtra India |
+| 11 Dec 09:35 AM | Citi | [Fullstack Software Engineer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Fullstack-Software-Engineer_261005640) | Pune Maharashtra India; CHENNAI, TAMIL NADU  CHENNAI |
+| 11 Dec 09:35 AM | Citi | [Generative AI Software Engineer](https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Generative-AI-Software-Engineer_261001423) | Pune Maharashtra India |
+| 11 Dec 09:35 AM | Northern Trust | [Full Stack Software Developer, React + .NET](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Bangalore-India/Full-Stack-Software-Developer--React---NET_R164279) | Bangalore, India |
+| 11 Dec 09:35 AM | Northern Trust | [Data Engineer](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Data-Engineer_R162854) | Pune, India |
+| 11 Dec 09:35 AM | Northern Trust | [Java Integration & DevSecOps Engineer](https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Java-Integration---DevSecOps-Engineer_R158438) | Pune, India |
+| 11 Dec 09:35 AM | Nvidia | [System Software Engineer](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Bengaluru/System-Software-Engineer_JR2030549) | India, Bengaluru; India, Pune |
+| 11 Dec 09:35 AM | Nvidia | [System Software Engineer - GPU Profiling](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/System-Software-Engineer---GPU-Profiling_JR2020625) | 2 Locations |
+| 11 Dec 09:35 AM | Sprinklr | [IT AI and Automation Engineer](https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/India---Haryana---Gurgaon/Senior-Helpdesk-Analyst_112834-JOB-1) | India - Haryana - Gurgaon |
+| 11 Dec 09:35 AM | Sprinklr | [Support Platform Administrator](https://sprinklr.wd1.myworkdayjobs.com/en-US/careers/job/India---Haryana---Gurgaon/Support-Platform-Administrator_113324-JOB) | India - Haryana - Gurgaon; India - Karnataka - Bangalore |
+| 11 Dec 09:35 AM | State Street | [Cloud Platform Engineering - Azure Security, AVP](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Cloud-Platform-Engineering---Azure-Security--AVP_R-798939) | Hyderabad, India |
 | 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10561005/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND |
 | 10 Dec 05:24 PM | Amazon | [Software Development Engineer, Time & Pay Innovation](https://www.amazon.jobs/en/jobs/10561007/software-development-engineer-time-pay-innovation) | Hyderabad, Telangana, IND |
 | 10 Dec 05:24 PM | Amazon | [Software Development Engineer, WW Services Tech](https://www.amazon.jobs/en/jobs/10557470/software-development-engineer-ww-services-tech) | Hyderabad, Telangana, IND |
@@ -125,20 +128,18 @@ _Nothing open right now._
 
 </details>
 
-<details><summary><b>Location not listed</b> (19, could be India or abroad, open the link to check)</summary>
+<details><summary><b>Location not listed</b> (17, could be India or abroad, open the link to check)</summary>
 
 | Found | Company | Role | Location |
 |---|---|---|---|
 | 🆕 12 Dec 05:00 AM | Apple | [Site Reliability Engineer](https://jobs.apple.com/en-in/details/200690092-1052/site-reliability-engineer?team=SFTWR) | — |
 | 🆕 12 Dec 05:00 AM | SAP | [Solution Support Engineer (Multiple Positions Available)](https://jobs.sap.com/en/jobs/744000166751459/solution-support-engineer-multiple-positions-available/) | — |
-| 🆕 12 Dec 05:00 AM | SAP | [Chief Domain Advisor - AI Advisory EC&O: Engineering, Construction, and Operations](https://jobs.sap.com/en/jobs/744000166736419/chief-domain-advisor-ai-advisory-eco-engineering-construction-and-operations/) | — |
-| 🆕 11 Dec 09:35 AM | Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) | 7 Locations |
+| 11 Dec 09:35 AM | Adobe | [2027 University Graduate - Machine Learning Engineer](https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Machine-Learning-Engineer_R172085) | 7 Locations |
 | 10 Dec 05:48 PM | Intuit | [Information Technology](https://jobs.intuit.com/category/information-technology-jobs/27595/68347/1) | — |
 | 10 Dec 05:24 PM | Atlassian | [Machine Learning Engineer - Core Machine Learning](https://www.atlassian.com/company/careers/details/31201) | — |
 | 10 Dec 05:24 PM | Atlassian | [Full Stack Software Engineer](https://www.atlassian.com/company/careers/details/25566) | — |
 | 10 Dec 05:24 PM | Atlassian | [Backend Software Engineer](https://www.atlassian.com/company/careers/details/27794) | — |
 | 10 Dec 05:24 PM | Apple | [Machine Learning Engineer – Apple Ads](https://jobs.apple.com/en-in/details/200698736-1052/machine-learning-engineer-apple-ads?team=SFTWR) | — |
-| 10 Dec 05:24 PM | Atlassian | [Solutions Engineer, Mid-Market (Central)](https://www.atlassian.com/company/careers/details/28446) | — |
 | 10 Dec 05:24 PM | Apple | [Machine Learning Engineer - Finance Data and Technology (FDT)](https://jobs.apple.com/en-in/details/200698104-0321/machine-learning-engineer-finance-data-and-technology-fdt?team=CORSV) | — |
 | 10 Dec 05:24 PM | Atlassian | [Full Stack Software Engineer (Multiple Positions)](https://www.atlassian.com/company/careers/details/31101) | — |
 | 10 Dec 05:24 PM | Apple | [Software Engineer - Finance Data and Technology (FDT)](https://jobs.apple.com/en-in/details/200698102-0321/software-engineer-finance-data-and-technology-fdt?team=CORSV) | — |
